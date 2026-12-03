@@ -67,7 +67,7 @@ router.post('/phase-3/update-v3/do-you-own-any-land', function(req, res) {
   var makeChanges = req.session.data['make-changes']
 
   if (makeChanges === 'yes') {
-    res.redirect('/phase-3/update-v3/location-of-land')
+    res.redirect('/phase-3/update-v3/14-do-you-need-to-make-any-changes-to-this-overseas-entity')
   } else {
     res.redirect('/phase-3/update-v3/36-check-your-answers-before-submitting')
   }
