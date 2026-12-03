@@ -1,0 +1,143 @@
+{% extends "layout.html" %}
+
+{% block pageTitle %}
+
+Do you want to add another trust?
+ – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+{% block content %}
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+
+
+   
+<form action="/Manage-phase3-v2/adding-new-title-numbers-england-alt-3-original" method="post">
+
+<h1 class="govuk-heading-xl govuk-!-margin-bottom-5">Title numbers in England or Wales</h1>
+
+
+
+<h2 class="govuk-heading-l">Title numbers of all land or property owned by the Overseas Entity in England or Wales</h2>
+
+
+<h2 class="govuk-heading-m">Title numbers</h2>
+
+<dl class="govuk-summary-list">
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      NG529847
+    </dt>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="/change-title-number/NG529847">
+        Remove<span class="govuk-visually-hidden"> title number NG529847</span>
+      </a>
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      NG529847
+    </dt>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="/change-title-number/NG529847">
+        Remove<span class="govuk-visually-hidden"> title number NG529847</span>
+      </a>
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      NG529847
+    </dt>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="/change-title-number/NG529847">
+        Remove<span class="govuk-visually-hidden"> title number NG529847</span>
+      </a>
+    </dd>
+  </div>
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      NG529847
+    </dt>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="/change-title-number/NG529847">
+        Remove<span class="govuk-visually-hidden"> title number NG529847</span>
+      </a>
+    </dd>
+  </div>
+</dl>
+
+
+<h2 class="govuk-heading-l">Add more title numbers for this Overseas Entity</h2>
+
+
+
+<div class="govuk-inset-text">
+
+  <div class="govuk-form-group">
+    <h2 class="govuk-label-wrapper">
+      <label class="govuk-label govuk-label--m" for="event-name">
+        Enter title number
+      </label>
+    </h2>
+
+    <div id="event-name-hint" class="govuk-hint">
+      Once you have finished typing in the title number select Add
+    </div>
+
+    
+
+    <input class="govuk-input govuk-!-width-one-quarter"
+      id="event-name"
+      name="eventName"
+      type="text"
+      aria-describedby="event-name-hint">
+  </div>
+
+  <button type="submit"
+    class="govuk-button govuk-button--secondary"
+    data-module="govuk-button">
+    Add
+  </button>
+
+  
+</div>
+
+<details class="govuk-details">
+  <summary class="govuk-details__summary">
+    <span class="govuk-details__summary-text">
+      Where do I find title numbers?
+    </span>
+  </summary>
+  <div class="govuk-details__text">
+   <p class="govuk-body-m">You can find a title number by downloading the title register or title plan from the UK land registry where the property or land is registered:</p>
+<p class="govuk-body-m"><a href="">HM Land Registry</a> (England and Wales)</p>
+<p class="govuk-body-m"><a href="">Registers of Scotland</a></p>
+<p class="govuk-body-m"><a href="">Land Registry of Northern Ireland</a></p>
+<p class="govuk-body-m">You'll need to pay a fee for each title register or title plan you download. The fee varies depending on the land registry.</p>
+
+
+  </div>
+</details>
+ 
+<p class="govuk-body">Once all title numbers owned by the Overseas Entity have been added to the above list you can select save and continue.</p>
+<br>
+
+
+
+      {{ govukButton({
+        text: "Save and continue"
+      }) }}
+      </form>
+
+
+
+
+    </div>
+  </div>
+
+{% endblock %}
