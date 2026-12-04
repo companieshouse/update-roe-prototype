@@ -28,7 +28,7 @@ router.use('/', require('./routes/v15-routes.js'))
 
 router.use('/', require('./routes/remove-phase3-v1.js'))
 
-router.use('/', require('./routes/Manage-phase3-v2.js'))
+//router.use('/', require('./routes/Manage-phase3-v2.js'))
 
 
 router.use('/', require('./routes/phase3-update-v3.js'))
