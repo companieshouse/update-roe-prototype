@@ -12,30 +12,74 @@
 
   <div class="govuk-grid-row">
     <div class="govuk-grid-column-two-thirds">
-      <div class="interrupt-card">
+ 
         <h1 class="govuk-heading-l">Before you start</h3>
 
-          <h2 class="govuk-heading-m">Authentication code</h2>
+   <h2 class="govuk-heading-m">New requirements</h2>
 
-  <p class="govuk-body">
-     You will need the overseas entity's authentication code to file this update statement.</p>
-  <p class="govuk-body"> If you need to request one, search for the overseas entity on the <a href="https://find-and-update.company-information.service.gov.uk/">Companies House register</a>,  then select 'Request an authentication code'. We'll send the code to the email address that we have on record for the overseas entity.</p>
+      <p class="govuk-body">You now need to provide:</p>
+<ul class="govuk-list govuk-list--bullet">
+  <li>title numbers for all registered land and property owned by the overseas entity.</li>
+  <li>details of all beneficiaries of trusts who were added and removed during the update period.</li>
+  <li>the beneficial owners of all legal entities who are settlors and grantors within trusts.</li>
+</ul>
+
+<div class="govuk-warning-text">
+  <span class="govuk-warning-text__icon" aria-hidden="true">!</span>
+  <strong class="govuk-warning-text__text">
+    <span class="govuk-visually-hidden">Warning</span>
+    All new information must be subject to the same verification checks. These must be completed within the 3 month period before submitting your update statement.
+  </strong>
+</div>
+
+ <h2 class="govuk-heading-m">Information you must have before starting journey</h2>
+
+          <p class="govuk-body">You must have:</p>
+<ul class="govuk-list govuk-list--bullet">
+  <li>your authentication code</li>
+  <li>the agent assurance code if changes have been made</li>
+  <li>details of all registered land or property owned by the overseas entity</li>
+</ul>
 
 
-          <h2 class="govuk-heading-m">Verification checks</h2>
 
-  <p class="govuk-body">
-     If there have been any changes to the overseas entity, its beneficial owners or managing officers, these changes must be verified by a UK-regulated agent. If you're adding title or folio numbers for the entity's property or land, this needs to be verified too. </p>
-     
-     
-     <p>This must be done no more than 3 months before the date of this update statement. </p>
-  <p class="govuk-body">
-     The UK-regulated agent will need to provide their <a href="https://www.gov.uk/guidance/agent-assurance-codes" class="govuk-link">agent assurance code</a> to confirm they have authorisation to carry out verification checks.</p>
-  <p class="govuk-body">
-     If you are not changing any information, you will not need to complete any verification checks. </p>
+<details class="govuk-details">
+  <summary class="govuk-details__summary">
+    <span class="govuk-details__summary-text">
+     Where do I find my authentication code
+    </span>
+  </summary>
+  <div class="govuk-details__text">
+ If you need to request one, search for the overseas entity on the <a href="https://find-and-update.company-information.service.gov.uk/">Companies House register</a>,  then select 'Request an authentication code'. We'll send the code to the email address that we have on record for the overseas entity. </div>
+</details>
+
+<details class="govuk-details">
+  <summary class="govuk-details__summary">
+    <span class="govuk-details__summary-text">
+    Where do I find the agent assurance codes?
+    </span>
+  </summary>
+  <div class="govuk-details__text">
+The UK-regulated agent will need to provide their <a href="https://www.gov.uk/guidance/agent-assurance-codes" class="govuk-link">agent assurance code</a> to confirm they have authorisation to carry out verification checks.</div>
+</details>
 
 
-
+   <div class="govuk-form-group">
+  <fieldset class="govuk-fieldset" aria-describedby="waste-hint">
+    <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
+  
+    </legend>
+    <div class="govuk-checkboxes" data-module="govuk-checkboxes">
+      <div class="govuk-checkboxes__item">
+        <input class="govuk-checkboxes__input" id="waste" name="waste" type="checkbox" value="carcasses">
+        <label class="govuk-label govuk-checkboxes__label" for="waste">
+          I confirm I have read and understand the new requirements for the update statement.
+        </label>
+      </div>
+    
+    </div>
+  </fieldset>
+</div>
 
   {{ govukButton({
     text: "Continue",
@@ -45,7 +89,7 @@
         </div>
       </form>
 
-    </div>
+  
   </div>
 
 {% endblock %}

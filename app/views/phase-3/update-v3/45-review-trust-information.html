@@ -1,7 +1,7 @@
+
 {% extends "layouts/main.html" %}
 
 {% block pageTitle %}
-
 You're about to review trusts information – {{ serviceName }} – GOV.UK
 {% endblock %}
 
@@ -9,36 +9,52 @@ You're about to review trusts information – {{ serviceName }} – GOV.UK
   {% include "includes/before-content.html" %}
 {% endblock %}
 
-
 {% block content %}
+
 <div class="govuk-grid-row">
   <div class="govuk-grid-column-two-thirds">
 
-<h1 class="govuk-heading-xl">You're about to review trust information</h1>
+    <h1 class="govuk-heading-xl">
+      You're about to review trust information
+    </h1>
 
+    <p class="govuk-body">
+      At least one individual or entity you've told us about is a beneficial owner of the overseas entity, due to being a trustee of a trust.
+    </p>
 
-      <p class="govuk-body">At least one individual or entity you've told us about is a beneficial owner of the overseas entity, due to being a trustee of a trust.</p>
-      <p class="govuk-body">If we already hold trust information for this entity, you can review it in this section, and update it if needed.</p>
-      <div class="govuk-inset-text">
-        We can only show information that has been previously provided. You may need to <span class="govuk-!-font-weight-bold">enter any information that's missing</span>.
-      </div>
-      <p class="govuk-body">You can also:</p>
-      <ul class="govuk-body">
-        <li>add any new trusts and tell us about their former beneficial owners, beneficiaries, settlors, grantors or interested persons</li>
-        <li>remove any trusts that are no longer involved in the overseas entity</li>
-      </ul>
+    <p class="govuk-body">
+      If we already hold trust information for this entity, you can review it in this section, and update it if needed.
+    </p>
 
-
-
-
-
-      {{ govukButton({
-        text: "Continue",
-        href: '46-review-trust'
-      }) }}
-
-
+    <div class="govuk-inset-text">
+      We can only show information that has been previously provided. You may need to
+      <span class="govuk-!-font-weight-bold">enter any information that's missing</span>.
     </div>
+
+    <p class="govuk-body">You can also:</p>
+
+    <ul class="govuk-list govuk-list--bullet">
+      <li>add any new trusts and tell us about their former beneficial owners, beneficiaries, settlors, grantors or interested persons</li>
+      <li>remove any trusts that are no longer involved in the overseas entity</li>
+    </ul>
+
+    <h2 class="govuk-heading-m govuk-!-margin-top-3 govuk-!-margin-bottom-2">
+      New requirements
+    </h2>
+
+    <p class="govuk-body">
+      You must now provide the beneficiaries for all legal entities who are the settlor or grantor of a trust.</p>
+    <p>You must also provide all beneficial owners who have been associated with this trust since the last update statement, even if they are no longer a beneficial owner.
+    </p>
+
+    <div class="govuk-!-margin-top-8">
+  {{ govukButton({
+    text: "Continue",
+    href: '46-review-trust'
+  }) }}
+</div>
+
   </div>
+</div>
 
 {% endblock %}

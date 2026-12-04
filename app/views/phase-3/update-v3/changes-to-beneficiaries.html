@@ -1,0 +1,76 @@
+
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+Will you be making any changes to the overseas entity? – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <form method="post">
+
+      <span class="govuk-caption-l">
+        {{ data['overseas-name'] }} - OE001485
+      </span>
+
+      <h1 class="govuk-heading-xl govuk-!-margin-bottom-3">
+        Have there been any changes to beneficiaries of trusts?
+      </h1>
+
+      <p class="govuk-body govuk-!-margin-top-0 govuk-!-margin-bottom-3">
+        You must inform us if there have been any changes to the beneficiaries of trusts linked to this overseas entity since the last update statement.
+      </p>
+
+      <div class="govuk-warning-text govuk-!-margin-top-2 govuk-!-margin-bottom-3">
+        <span class="govuk-warning-text__icon" aria-hidden="true">!</span>
+        <strong class="govuk-warning-text__text">
+          <span class="govuk-visually-hidden">Warning</span>
+          You must inform us if any beneficiaries were added and removed in this period.
+        </strong>
+      </div>
+
+      <div class="govuk-form-group govuk-!-margin-bottom-4">
+
+        <fieldset class="govuk-fieldset">
+
+          <div class="govuk-radios" data-module="govuk-radios">
+
+            <div class="govuk-radios__item">
+              <input class="govuk-radios__input" id="whereDoYouLive" name="whereDoYouLive" type="radio" value="england">
+              <label class="govuk-label govuk-radios__label" for="whereDoYouLive">
+                Yes - there have been changes to beneficiaries of trusts since the last update statement
+              </label>
+            </div>
+
+            <div class="govuk-radios__item">
+              <input class="govuk-radios__input" id="whereDoYouLive-2" name="whereDoYouLive" type="radio" value="scotland">
+              <label class="govuk-label govuk-radios__label" for="whereDoYouLive-2">
+                No - there have been no changes to beneficiaries of trusts since the last update statement
+              </label>
+            </div>
+
+          </div>
+
+        </fieldset>
+
+      </div>
+
+      <div class="govuk-button-group">
+        <button type="submit" class="govuk-button" data-module="govuk-button">
+          Continue
+        </button>
+      </div>
+
+    </form>
+
+  </div>
+</div>
+
+{% endblock %}

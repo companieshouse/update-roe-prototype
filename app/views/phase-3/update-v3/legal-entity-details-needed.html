@@ -1,0 +1,46 @@
+
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+Will you be making any changes to the overseas entity? – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <form method="post">
+
+      <span class="govuk-caption-l">
+        {{ data['overseas-name'] }} - OE001485
+      </span>
+
+      <h1 class="govuk-heading-xl govuk-!-margin-bottom-4">
+        You need to provide information concerning your trust
+      </h1>
+
+      <p class="govuk-body govuk-!-margin-top-0 govuk-!-margin-bottom-3">
+        We have identified that you have a trust with a legal entity as a settlor or grantor.
+      </p>
+
+      <p class="govuk-body govuk-!-margin-top-0 govuk-!-margin-bottom-6">
+        You are now required to provide the beneficial owners associated with this legal entity. These details must be verified by an agent with an agent assurance code.
+      </p>
+
+      <div class="govuk-!-margin-top-6">
+        {{ govukButton({
+          text: "Continue"
+        }) }}
+      </div>
+
+    </form>
+
+  </div>
+</div>
+
+{% endblock %}
