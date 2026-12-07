@@ -1,9 +1,9 @@
+
 {% extends "layouts/main.html" %}
 
 {% block pageTitle %}
-
 Do you want to add another trust?
- – {{ serviceName }} – GOV.UK
+– {{ serviceName }} – GOV.UK
 {% endblock %}
 
 {% block beforeContent %}
@@ -14,61 +14,95 @@ Do you want to add another trust?
 <div class="govuk-grid-row">
   <div class="govuk-grid-column-two-thirds">
 
+    <form action="36-check-your-answers-before-submitting" method="get">
 
+      <h1 class="govuk-heading-xl">
+        Trusts associated with the overseas entity
+      </h1>
 
-   
-   <form action="36-check-your-answers-before-submitting" method="get">
-
-<h1 class="govuk-heading-xl">Trusts associated with the overseas entity</h1>
 
 {{ govukTable({
-            caption: "What you have reviewed",
-            captionClasses: "govuk-table__caption--m",
-            firstCellIsHeader: true,
-            head: [
-            {
-              text: "Trust",
-              classes: "govuk-visually-hidden"
-            },
-              {
-                text: "Change",
-                classes: "govuk-visually-hidden"
-              },
-              {
-                text: "Change",
-                classes: "govuk-visually-hidden"
-              }
-            ],
-            rows: [
-              [
-            
-              {
-                text: "Islands Trust"
-              },
-              {
-                text: "Removed"
-              },
-              {
-                html: '<a href="/register/trusts/trust-details-edit">Change</a>',
-              visuallyHiddenText: "Trust - Islands Trust"
-              }
-             ],
-             [
-
-              {
-                text: "Cayman Trust"
-              },
-              {
-                text: "Active"
-              },
-              {
-                html: '<a href="/register/trusts/trust-details-edit">Change</a>',
-              visuallyHiddenText: "Trust - Islands Trust"
-              }
-             ]
-            ]
-          }) }}
-
+  caption: "What you have reviewed",
+  captionClasses: "govuk-table__caption--m",
+  firstCellIsHeader: true,
+  head: [
+    {
+      text: "Trust",
+      classes: "govuk-visually-hidden"
+    },
+    {
+      text: "Status",
+      classes: "govuk-visually-hidden"
+    },
+    {
+      text: "Change",
+      classes: "govuk-visually-hidden"
+    }
+  ],
+  rows: [
+    [
+      {
+        text: "Islands Trust"
+      },
+      {
+        text: "Removed"
+      },
+      {
+        html: '<a href="/register/trusts/trust-details-edit">Change</a>',
+        format: "html",
+        visuallyHiddenText: "Trust - Islands Trust"
+      }
+    ],
+    [
+      {
+        text: "Cayman Trust"
+      },
+      {
+        html: govukTag({
+          text: "Active",
+          classes: "govuk-tag--green"
+        })
+      },
+      {
+        html: '<a href="/register/trusts/trust-details-edit">Change</a>',
+        format: "html",
+        visuallyHiddenText: "Trust - Cayman Trust"
+      }
+    ],
+    [
+      {
+        text: "Overseas Trust"
+      },
+      {
+        html: govukTag({
+          text: "Missing information",
+          classes: "govuk-tag--orange"
+        })
+      },
+      {
+        html: '<a href="/register/trusts/trust-details-edit">Change</a>',
+        format: "html",
+        visuallyHiddenText: "Trust - Overseas Trust"
+      }
+    ],
+    [
+      {
+        text: "Overseas other Trust"
+      },
+      {
+        html: govukTag({
+          text: "Information needed",
+          classes: "govuk-tag--red"
+        })
+      },
+      {
+        html: '<a href="/register/trusts/trust-details-edit">Change</a>',
+        format: "html",
+        visuallyHiddenText: "Trust - Overseas other Trust"
+      }
+    ]
+  ]
+}) }}
 
 {{ govukRadios({
   classes: "govuk-radios",
@@ -76,15 +110,11 @@ Do you want to add another trust?
   name: "addTrust",
   fieldset: {
     legend: {
-      text: "Do you need to add another trust?
-",
+      text: "Do you need to add another trust?",
       isPageHeading: true,
       classes: "govuk-fieldset__legend--m"
     }
   },
-  hint: {
-  text: " "
-},
   items: [
     {
       value: "yes",
@@ -97,18 +127,13 @@ Do you want to add another trust?
   ]
 }) }}
 
-
-
-
       {{ govukButton({
         text: "Save and continue"
       }) }}
-      </form>
 
+    </form>
 
-
-
-    </div>
   </div>
-
+</div>
 {% endblock %}
+
