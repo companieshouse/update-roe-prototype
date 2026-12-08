@@ -1,0 +1,118 @@
+
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Individuals or entities relevant to the trust – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <span class="govuk-caption-l">{{ data['trust-name'] }}</span>
+
+    <h1 class="govuk-heading-xl">
+   Confirm all beneficial owners of the legal entity Islands Trust
+    </h1>
+
+    <p class="govuk-body">The beneficial owners associated with this legal entity are:</p>
+    
+
+    <form class="form" action="" method="post">
+
+      <h2 class="govuk-heading-m">
+      Individuals
+    </h2>
+
+{{ govukSummaryList({
+  rows: [
+    {
+   
+    },
+    {
+      key: {
+        text: "Fred Lock"
+      },
+      actions: {
+        items: [
+          {
+            href: "/change-fred-lock",
+            text: "Change",
+            visuallyHiddenText: "Fred Lock"
+          }
+        ]
+      }
+    }
+  ]
+}) }}
+
+<h2 class="govuk-heading-m">Legal entities</h2>
+
+{{ govukSummaryList({
+  rows: [
+    {
+ 
+    },
+    {
+      key: {
+        text: "Salcombe Ltd"
+      },
+      actions: {
+        items: [
+          {
+            href: "/change-salcombe-ltd",
+            text: "Change",
+            visuallyHiddenText: "Salcombe Ltd"
+          }
+        ]
+      }
+    }
+  ]
+}) }}
+     
+
+     
+{{ govukRadios({
+  idPrefix: "trustTypes",
+  name: "trustTypes",
+  fieldset: {
+    legend: {
+      text: "What do you want to do next?",
+      isPageHeading: false,
+      classes: "govuk-fieldset__legend--m"
+    }
+  },
+  items: [
+    {
+      value: "individual-trusts",
+      text: "Add another individual"
+    },
+    {
+      value: "ole-trusts",
+      text: "Add another legal entity"
+    },
+    {
+      divider: "or"
+    },
+    {
+      value: "confirmed",
+      text: "I confirm that I have added all beneficial owners associated with Islands Trust."
+    }
+  ]
+}) }}
+
+      {{ govukButton({
+        text: "Save and continue"
+      }) }}
+
+    </form>
+
+  </div>
+</div>
+
+{% endblock %}
