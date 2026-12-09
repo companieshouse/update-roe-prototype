@@ -64,15 +64,16 @@ router.post('/phase-3/update-v3/19-who-is-completing-this-update-1', function(re
 
 router.post('/phase-3/update-v3/do-you-own-any-land', function(req, res) {
 
-  var makeChanges = req.session.data['make-changes']
+  var ownsUkLandOrProperty = req.session.data['ownsUkLandOrProperty']
 
-  if (makeChanges === 'yes') {
-    res.redirect('/phase-3/update-v3/14-do-you-need-to-make-any-changes-to-this-overseas-entity')
+  if (ownsUkLandOrProperty === 'yes') {
+    res.redirect('/phase-3/update-v3/19-who-is-completing-this-update-1')
   } else {
-    res.redirect('/phase-3/update-v3/36-check-your-answers-before-submitting')
+    res.redirect('')
   }
 
 })
+
 
 router.post('/phase-3/update-v3/do-you-own-any-land-2', function(req, res) {
 
@@ -320,6 +321,44 @@ router.get( '/44-tell-us-about-the-former-beneficial-owner', function ( req, res
   res.render( '44-tell-us-about-the-former-beneficial-owner')
   })
 }
+
+
+
+
+// Trust beneficial owner legal entity 
+
+router.post('/phase-3/update-v3/beneficial-owner-details-option-check', function(request, response) {
+
+
+  var trustTypes = request.session.data['trustTypes']
+
+  if (trustTypes == "individual-trusts"){
+      response.redirect("ben-owner-individual")
+  } else if (trustTypes == "ole-trusts"){
+      response.redirect("ben-owners-info")
+  } else if (trustTypes == "confirmed"){
+      response.redirect("49-legal-entities")
+  }
+})
+
+// Adding an individual beneificial owner or legal entity beneficial owner to the trust 
+
+
+router.post('/phase-3/update-v3/ben-owner-individual', function(request, response) {
+
+  response.redirect("beneficial-owner-details-option-check");
+
+})
+
+
+
+
+
+router.post('/phase-3/update-v3/ben-owners-info', function(request, response) {
+
+  response.redirect("beneficial-owner-details-option-check");
+
+})
 
 
 //40-individuals-or-entities-involved-in-the-trust

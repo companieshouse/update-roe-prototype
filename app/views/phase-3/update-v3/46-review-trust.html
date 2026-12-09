@@ -12,17 +12,15 @@
 {% block content %}
 
   <div class="govuk-grid-row">
+
+  <form class="form" action="43-tell-us-about-the-legal-entity" method="post">
+
     <div class="govuk-grid-column-two-thirds">
       <span class="govuk-caption-l">{{ data['trust-name'] }}</span>
       <h1 class="govuk-heading-xl">Review the trust</h1>
       <p class="govuk-!-margin-bottom-5 govuk-!-margin-top-5">If you need to update this information, you can change the answers here.</p>
 
 
-
-
-
-        {% from "govuk/components/checkboxes/macro.njk" import govukCheckboxes %}
-        {% from "govuk/components/input/macro.njk" import govukInput %}
 
         {% set bodateHtml %}
         {{ govukDateInput({
@@ -40,12 +38,6 @@
           }
         }) }}
         {% endset -%}
-
-
-
-
-
-
 
 
 
@@ -128,10 +120,6 @@
   ]
 }) }}
 
-
-
-
-        <form class="form" action="47-former-beneficial-owners" method="post">
 
 
 
