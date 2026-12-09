@@ -768,7 +768,7 @@ router.post('/add-title-numbers', function (req, res) {
     res.redirect('/phase-3/update-v3/ireland-no-land')
 
   } else if (location === 'abroad') {
-    res.redirect('/phase-3/update-v3/')
+    res.redirect('/phase-3/update-v3/24-youre-about-to-review-beneficial-owner-and-managing-officer-information')
 
   } else {
     res.redirect('/current-page')
@@ -791,7 +791,7 @@ router.post('/add-title-numbers-1', function (req, res) {
     res.redirect('/phase-3/update-v3/ireland-no-land')
 
   } else if (location === 'abroad') {
-    res.redirect('/phase-3/update-v3/')
+    res.redirect('/phase-3/update-v3/24-youre-about-to-review-beneficial-owner-and-managing-officer-information')
 
   } else {
     res.redirect('/current-page')
@@ -814,7 +814,7 @@ router.post('/add-title-numbers-2', function (req, res) {
     res.redirect('/phase-3/update-v3/ireland-folio-numbers')
 
   } else if (location === 'abroad') {
-    res.redirect('/phase-3/update-v3/24-youre-about-to-review-beneficial-owner')
+    res.redirect('/phase-3/update-v3/24-youre-about-to-review-beneficial-owner-and-managing-officer-information')
 
   } else {
     res.redirect('/current-page')

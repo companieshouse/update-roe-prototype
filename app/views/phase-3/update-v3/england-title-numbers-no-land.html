@@ -52,16 +52,19 @@ Do you want to add another trust?
       aria-describedby="event-name-hint">
   </div>
 
-  <button type="submit"
-    class="govuk-button govuk-button--secondary"
-    data-module="govuk-button">
-    Add title number
-  </button>
+
+
+  {{ govukButton({
+  text: "Add title number",
+  classes: "govuk-button--secondary",
+  href: "/phase-3/update-v3/england-title-numbers"
+}) }}
 </div>
 
-      {{ govukButton({
-        text: "Save and continue"
-      }) }}
+    {{ govukButton({
+  text: "Save and continue",
+  href: "/phase-3/update-v3/add-title-numbers"
+}) }}
       </form>
 
 

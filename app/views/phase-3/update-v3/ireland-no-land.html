@@ -17,7 +17,7 @@ Do you want to add another trust?
 
 
    
-<form action="/phase-3/update-v3/adding-new-title-numbers-scotland-alt-2
+<form action="/phase-3/ireland-no-land
 " method="post">
 
 <h1 class="govuk-heading-xl govuk-!-margin-bottom-5">Land or property in Northern Ireland</h1>
@@ -37,7 +37,7 @@ Do you want to add another trust?
 
   <div class="govuk-form-group">
 
-    <h2 class="govuk-heading-m">Add title numbers for land or property in Northern Ireland</h2>
+    <h2 class="govuk-heading-m">Add folio numbers for land or property in Northern Ireland</h2>
 
     <div id="event-name-hint" class="govuk-hint">
       Enter and add one folio number at a time
@@ -52,16 +52,18 @@ Do you want to add another trust?
       aria-describedby="event-name-hint">
   </div>
 
-  <button type="submit"
-    class="govuk-button govuk-button--secondary"
-    data-module="govuk-button">
-    Add folio number
-  </button>
+  {{ govukButton({
+  text: "Add folio number",
+  classes: "govuk-button--secondary",
+  href: "/phase-3/update-v3/ireland-folio-numbers"
+}) }}
 </div>
 
-      {{ govukButton({
-        text: "Save and continue"
-      }) }}
+    {{ govukButton({
+  text: "Save and continue",
+  href: "/phase-3/update-v3/add-title-numbers-1"
+}) }}
+
       </form>
 
 
