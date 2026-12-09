@@ -1,0 +1,127 @@
+
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Beneficial owners or managing officers involved in the overseas entity – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <form class="form" action="../02a-bo-identified" method="get">
+
+      <span class="govuk-caption-l">
+        {{ data['overseas-name'] }} - {{ data['overseas-id'] }}
+      </span>
+
+      <h1 class="govuk-heading-xl">
+        Review UK land or property owned by the Overseas Entity
+      </h1>
+
+
+      <dl class="govuk-summary-list">
+
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            England and Wales
+          </dt>
+          <dd class="govuk-summary-list__value">
+            1 title number
+          </dd>
+          <dd class="govuk-summary-list__actions">
+            <a class="govuk-link" href="#">
+              View or change<span class="govuk-visually-hidden"> England and Wales</span>
+            </a>
+          </dd>
+        </div>
+ <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            Northern Ireland
+          </dt>
+          <dd class="govuk-summary-list__value">
+            1 folio number
+          </dd>
+          <dd class="govuk-summary-list__actions">
+            <a class="govuk-link" href="#">
+              View or change<span class="govuk-visually-hidden"> Northern Ireland</span>
+            </a>
+          </dd>
+        </div>
+
+       
+
+
+      </dl>
+
+      <div class="govuk-!-margin-top-6">
+
+        {{ govukRadios({
+          idPrefix: "boType",
+          name: "boType",
+          fieldset: {
+            legend: {
+              html: 'Add a reference number for UK land or property',
+              isPageHeading: false,
+              classes: "govuk-fieldset__legend--m"
+            }
+          },
+          items: [
+            {
+              value: "beneficialTypesIndividual",
+              text: "England and Wales"
+            },
+            {
+              value: "beneficialTypesOther",
+              text: "Northern Ireland"
+            },
+            {
+              value: "moTypesCorporate",
+              text: "Scotland"
+            }
+          ]
+        }) }}
+
+        <div class="govuk-!-margin-bottom-4">
+          <div class="govuk-grid-row">
+            <div class="govuk-grid-column-full">
+             <p class="govuk-body govuk-!-font-weight-bold govuk-!-margin-bottom-2">
+                Or
+              </p>
+            </div>
+          </div>
+
+          {{ govukRadios({
+            idPrefix: "confirmAllLand",
+            name: "boType",
+            items: [
+              {
+                value: "confirmAllLand",
+                html: "I've added reference numbers for all land or property owned by the overseas entity"
+              }
+            ]
+          }) }}
+        </div>
+
+        <div class="govuk-button-group">
+
+          {{ govukButton({
+            text: "Continue",
+            href: "england-title-numbers"
+          }) }}
+
+        </div>
+
+      </div>
+
+    </form>
+
+  </div>
+</div>
+
+{% endblock %}
