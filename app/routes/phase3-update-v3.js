@@ -798,7 +798,7 @@ router.post('/add-title-numbers', function (req, res) {
     res.redirect('/phase-3/update-v3/24-youre-about-to-review-beneficial-owner-and-managing-officer-information')
 
   } else {
-    res.redirect('/current-page')
+    res.redirect('/phase-3/update-v3/add-title-numbers')
   }
 
 })
@@ -821,7 +821,7 @@ router.post('/add-title-numbers-1', function (req, res) {
     res.redirect('/phase-3/update-v3/24-youre-about-to-review-beneficial-owner-and-managing-officer-information')
 
   } else {
-    res.redirect('/current-page')
+    res.redirect('/phase-3/update-v3/add-title-numbers-1')
   }
 
 })
@@ -844,7 +844,7 @@ router.post('/add-title-numbers-2', function (req, res) {
     res.redirect('/phase-3/update-v3/24-youre-about-to-review-beneficial-owner-and-managing-officer-information')
 
   } else {
-    res.redirect('/current-page')
+    res.redirect('/phase-3/update-v3/add-title-numbers-2')
   }
 
 })
