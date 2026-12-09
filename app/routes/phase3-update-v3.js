@@ -849,15 +849,9 @@ router.post('/add-title-numbers-2', function (req, res) {
 
 })
 
-router.post('/phase-3/update-v3/before-you-start', function (req, res) {
+router.post('/08-before-you-start', function (req, res) {
 
-  const understood = req.body['understood-requirements']
-
-  if (understood === 'yes') {
-    res.redirect('/phase-3/update-v3/09-what-is-the-overseas-entity-id')
-  } else {
-    res.redirect('/phase-3/update-v3/08-before-you-start')
-  }
+res.redirect('/phase-3/update-v3/09-what-is-the-overseas-entity-id')
 
 })
 
