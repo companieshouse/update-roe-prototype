@@ -38,7 +38,10 @@
 
 
 
- <h2 class="govuk-heading-m">Confirm you’ve understood the requirements </h2>
+<div class="govuk-form-group govuk-!-padding-top-5">
+  <fieldset
+    class="govuk-fieldset"
+    aria-describedby="confirm-information-hint">
 
   <form action="/phase-3/update-v3/before-you-start" method="post">
 
@@ -62,6 +65,95 @@
             for="understood-requirements">
             I understand I need to provide:
           </label>
+    <legend class="govuk-fieldset__legend govuk-fieldset__legend--m">
+      Confirm you’ve understood the requirements
+    </legend>
+
+
+    <div class="govuk-checkboxes" data-module="govuk-checkboxes">
+      <div class="govuk-checkboxes__item">
+        <input
+          class="govuk-checkboxes__input"
+          id="confirm-information-required"
+          name="confirmInformationRequired"
+          type="checkbox"
+          value="yes">
+
+        <label
+          class="govuk-label govuk-checkboxes__label"
+          for="confirm-information-required">
+          I  understand I need to provide:
+        </label>
+      </div>
+    </div>
+
+
+    <div id="confirm-information-hint" class="govuk-hint">
+    
+      <ul class="govuk-list govuk-!-padding-top-5 govuk-list--bullet">
+        <li>
+          references for any UK land or property owned by the overseas entity,
+          or leased in Scotland
+        </li>
+        <li>
+          more information about settlors or grantors, and changes to
+          beneficiary information (if there are trusts involved in the entity)
+        </li>
+      </ul>
+    </div>
+
+  </fieldset>
+</div>
+
+
+<!-- Suggestion -->
+<!-- <div class="govuk-form-group govuk-!-padding-top-5">
+  <fieldset
+    class="govuk-fieldset"
+    aria-describedby="confirm-information-hint">
+
+    <legend class="govuk-fieldset__legend govuk-fieldset__legend--m">
+      Confirm you've understood the requirements
+    </legend>
+
+    <div id="confirm-information-hint" class="govuk-hint">
+      <p>I understand I need to provide:</p>
+
+      <ul class="govuk-list govuk-list--bullet">
+        <li>
+          references for any UK land or property owned by the overseas entity,
+          or leased in Scotland
+        </li>
+        <li>
+          more information about settlors or grantors, and changes to
+          beneficiary information (if there are trusts involved in the entity)
+        </li>
+      </ul>
+    </div>
+
+    <div class="govuk-checkboxes" data-module="govuk-checkboxes">
+      <div class="govuk-checkboxes__item">
+        <input
+          class="govuk-checkboxes__input"
+          id="confirm-information-required"
+          name="confirmInformationRequired"
+          type="checkbox"
+          value="yes">
+
+        <label
+          class="govuk-label govuk-checkboxes__label"
+          for="confirm-information-required">
+          I understand I need to provide this information
+        </label>
+      </div>
+    </div>
+
+  </fieldset>
+</div> -->
+  {{ govukButton({
+    text: "Continue",
+        href: "09-what-is-the-overseas-entity-id"
+  }) }}
 
         </div>
 

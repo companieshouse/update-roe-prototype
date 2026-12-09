@@ -19,18 +19,29 @@ Company authentication
     <form action="12-date-of-the-update-statement" method="post" novalidate>
 
 <div class="govuk-form-group">
-  <span class="govuk-caption-xl govuk-body govuk-!-margin-bottom-3">Ashcroft Limited (OE001485)</span>
+  <span class="govuk-caption-xl govuk-body govuk-!-margin-bottom-3">
+    Ashcroft Limited (OE001485)
+  </span>
+
   <h1 class="govuk-label-wrapper">
-    <label class="govuk-label govuk-label--xl" for="event-name">
+    <label
+      class="govuk-label govuk-label--xl"
+      for="company-authentication-code">
       Enter the company authentication code
     </label>
   </h1>
-  <div id="event-name-hint" class="govuk-hint">
+
+  <div id="company-authentication-code-hint" class="govuk-hint">
     This is a 6 character code issued by us to each company.
   </div>
-    <input class="govuk-input govuk-input--width-10" id="width-10" name="width20" type="text">
-</div>
 
+  <input
+    class="govuk-input govuk-input--width-10"
+    id="company-authentication-code"
+    name="companyAuthenticationCode"
+    type="text"
+    aria-describedby="company-authentication-code-hint">
+</div>
 
 <details class="govuk-details">
   <summary class="govuk-details__summary">
@@ -39,34 +50,38 @@ Company authentication
     </span>
   </summary>
   <div class="govuk-details__text">
-  You'll need to <a href="..">request an authentication code</a>. It is sent by post.</div>
+    You'll need to <a href="..">request an authentication code</a>. It is sent by post.
+  </div>
 </details>
 
+<div class="govuk-checkboxes" data-module="govuk-checkboxes">
+  <div class="govuk-checkboxes__item">
+    <input
+      class="govuk-checkboxes__input"
+      id="save-company-details"
+      name="saveCompanyDetails"
+      type="checkbox"
+      value="yes">
 
+    <label
+      class="govuk-label govuk-checkboxes__label"
+      for="save-company-details">
+      Save the company details
+    </label>
 
-<div class="govuk-checkboxes__item">
-  <input class="govuk-checkboxes__input"
-         id="waste"
-         name="waste"
-         type="checkbox"
-         value="carcasses">
-
-  <label class="govuk-label govuk-checkboxes__label" for="waste">
-    Save the company details
-  </label>
-
-  <div class="govuk-hint govuk-checkboxes__hint">
-   If you save the details, we'll add the company to your account. You will not need to re-enter the authentication code for most online filings. You'll also be able to digitally authorise other people to file online for this company.
+    <div class="govuk-hint govuk-checkboxes__hint govuk-!-margin-bottom-6">
+      If you save the details, we'll add the company to your account. You will not need to re-enter the authentication code for most online filings. You'll also be able to digitally authorise other people to file online for this company.
+    </div>
   </div>
 </div>
 
-<br><br>
+{{ govukButton({
+  text: "Continue",
+  href: "12-date-of-the-update-statement"
+}) }}
 
-  {{ govukButton({
-    text: "Continue",
-    href: "12-date-of-the-update-statement"
-  }) }}
-          
+
+
 
 
     
