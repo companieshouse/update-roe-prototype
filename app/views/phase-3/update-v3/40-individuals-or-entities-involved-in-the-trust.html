@@ -1,188 +1,196 @@
-
 {% extends "layouts/main.html" %}
 
-{% block pageTitle %}
-  Individuals or entities relevant to the trust – {{ serviceName }} – GOV.UK
-{% endblock %}
+{% block pageTitle %} Individuals or entities relevant to the trust – {{ serviceName }} – GOV.UK {% endblock %}
 
-{% block beforeContent %}
-  {% include "includes/before-content.html" %}
-{% endblock %}
+{% block beforeContent %} {% include "includes/before-content.html" %} {% endblock %}
 
 {% block content %}
 
 <div class="govuk-grid-row">
-  <div class="govuk-grid-column-two-thirds">
+<div class="govuk-grid-column-two-thirds">
 
-    <span class="govuk-caption-l">{{ data['trust-name'] }}</span>
+<span class="govuk-caption-l">{{ data['trust-name'] }}</span>
 
-    <h1 class="govuk-heading-xl">
-      Individuals or entities relevant to the trust
-    </h1>
+<h1 class="govuk-heading-xl">
+  Individuals or entities relevant to the trust
+</h1>
 
-    <form class="form" action="" method="post">
-
-      <h2 class="govuk-heading-m">
-      Individuals
-    </h2>
-
-      {{ govukTable({
-   
-        captionClasses: "govuk-table__caption--m",
-        firstCellIsHeader: true,
-        head: [
-          {
-            text: "Name",
-            classes: "govuk-visually-hidden"
-          },
-          {
-            text: "Role in trust",
-            classes: "govuk-visually-hidden"
-          },
-          {
-            text: "Involvement",
-            classes: "govuk-visually-hidden"
-          },
-          {
-            text: "Change",
-            classes: "govuk-visually-hidden"
-          }
-        ],
-        rows: [
-          [
-            { text: "Joe Bloggs" },
-            { text: "Settlor" },
-            {
-              html: govukTag({
-                text: "Current",
-                classes: "govuk-tag--green"
-              })
-            },
-            {
-              html: '<a href="/register/trusts/trust-details-edit#involved">Change</a>',
-              format: "html",
-              visuallyHiddenText: "Joe Bloggs"
-            }
-          ],
-          [
-            { text: "Jane Wright" },
-            { text: "Trustee" },
-            { text: "" },
-            {
-              html: '<a href="/register/trusts/trust-historical-beneficial-owner-edit">Change</a>',
-              format: "html",
-              visuallyHiddenText: "Jane Wright"
-            }
-          ],
-          [
-            { text: "Fred Lock" },
-            { text: "Beneficiary" },
-            {
-              html: govukTag({
-                text: "Current",
-                classes: "govuk-tag--green"
-              })
-            },
-            {
-              html: '<a href="44-tell-us-about-the-former-beneficial-owner">Change</a>',
-              format: "html",
-              visuallyHiddenText: "Fred Lock"
-            }
-          ]
-        ]
-      }) }}
+<form class="form" action="" method="post">
 
   <h2 class="govuk-heading-m">
-      Legal entities
-    </h2>
-      {{ govukTable({
-       
-        captionClasses: "govuk-table__caption--m",
-        firstCellIsHeader: true,
-        head: [
-          {
-            text: "Name",
-            classes: "govuk-visually-hidden"
-          },
-          {
-            text: "Role in trust",
-            classes: "govuk-visually-hidden"
-          },
-          {
-            text: "Involvement",
-            classes: "govuk-visually-hidden"
-          },
-          {
-            text: "Change",
-            classes: "govuk-visually-hidden"
-          }
-        ],
-        rows: [
-          [
-            { text: "Acme Limited" },
-            { text: "Trustee" },
-            {
-              html: govukTag({
-                text: "Current",
-                classes: "govuk-tag--green"
-              })
-            },
-            {
-              html: '<a href="/register/trusts/trust-details-edit#involved">Change</a>',
-              format: "html",
-              visuallyHiddenText: "Acme Limited"
-            }
-          ],
-          [
-            { text: "Salcombe Ltd" },
-            { text: "Grantor" },
-            { text: "" },
-            {
-              html: '<a href="/register/trusts/trust-historical-beneficial-owner-edit">Change</a>',
-              format: "html",
-              visuallyHiddenText: "Salcombe Ltd"
-            }
-          ]
-        ]
-      }) }}
+    Individuals
+  </h2>
 
-     
-{{ govukRadios({
-  idPrefix: "trustTypes",
-  name: "trustTypes",
-  fieldset: {
-    legend: {
-      text: "What do you want to do next?",
-      isPageHeading: false,
-      classes: "govuk-fieldset__legend--m"
-    }
-  },
-  items: [
-    {
-      value: "individual-trusts",
-      text: "Add another individual"
+  {{ govukTable({
+    captionClasses: "govuk-table__caption--m",
+    firstCellIsHeader: true,
+    head: [
+      {
+        text: "Name",
+        classes: "govuk-visually-hidden"
+      },
+      {
+        text: "Role in trust",
+        classes: "govuk-visually-hidden"
+      },
+      {
+        text: "Involvement",
+        classes: "govuk-visually-hidden"
+      },
+      {
+        text: "Change",
+        classes: "govuk-visually-hidden"
+      }
+    ],
+    rows: [
+      [
+        { text: "Joe Bloggs" },
+        { text: "Settlor" },
+        {
+          html: govukTag({
+            text: "Current",
+            classes: "govuk-tag--green"
+          })
+        },
+        {
+          html: '<a href="/register/trusts/trust-details-edit#involved">Change</a>',
+          format: "html",
+          visuallyHiddenText: "Joe Bloggs"
+        }
+      ],
+      [
+        { text: "Jane Wright" },
+        { text: "Trustee" },
+        {
+          html: govukTag({
+            text: "Former",
+            classes: "govuk-tag--orange"
+          })
+        },
+        {
+          html: '<a href="/register/trusts/trust-historical-beneficial-owner-edit">Change</a>',
+          format: "html",
+          visuallyHiddenText: "Jane Wright"
+        }
+      ],
+      [
+        { text: "Fred Lock" },
+        { text: "Beneficiary" },
+        {
+          html: govukTag({
+            text: "Current",
+            classes: "govuk-tag--green"
+          })
+        },
+        {
+          html: '<a href="44-tell-us-about-the-former-beneficial-owner">Change</a>',
+          format: "html",
+          visuallyHiddenText: "Fred Lock"
+        }
+      ]
+    ]
+  }) }}
+
+  <h2 class="govuk-heading-m">
+    Legal entities
+  </h2>
+
+  {{ govukTable({
+    captionClasses: "govuk-table__caption--m",
+    firstCellIsHeader: true,
+    head: [
+      {
+        text: "Name",
+        classes: "govuk-visually-hidden"
+      },
+      {
+        text: "Role in trust",
+        classes: "govuk-visually-hidden"
+      },
+      {
+        text: "Involvement",
+        classes: "govuk-visually-hidden"
+      },
+      {
+        text: "Change",
+        classes: "govuk-visually-hidden"
+      }
+    ],
+    rows: [
+      [
+        { text: "Acme Limited" },
+        { text: "Trustee" },
+        {
+          html: govukTag({
+            text: "Current",
+            classes: "govuk-tag--green"
+          })
+        },
+        {
+          html: '<a href="/register/trusts/trust-details-edit#involved">Change</a>',
+          format: "html",
+          visuallyHiddenText: "Acme Limited"
+        }
+      ],
+      [
+        { text: "Salcombe Ltd" },
+        { text: "Grantor" },
+        {
+          html: govukTag({
+            text: "Former",
+            classes: "govuk-tag--orange"
+          })
+        },
+        {
+          html: '<a href="/register/trusts/trust-historical-beneficial-owner-edit">Change</a>',
+          format: "html",
+          visuallyHiddenText: "Salcombe Ltd"
+        }
+      ]
+    ]
+  }) }}
+
+  {{ govukRadios({
+    idPrefix: "trustTypes",
+    name: "trustTypes",
+    fieldset: {
+      legend: {
+        text: "What do you want to do next?",
+        isPageHeading: false,
+        classes: "govuk-fieldset__legend--m"
+      }
     },
-    {
-      value: "ole-trusts",
-      text: "Add another legal entity"
-    },
-    {
-      divider: "or"
-    },
-    {
-      value: "confirmed",
-      text: "I confirm that I have added all individuals and entities who are currently or have previously been involved in this trust."
-    }
-  ]
-}) }}
+    items: [
+      {
+        value: "former-beneficial-owner",
+        text: "Add former beneficial owner"
+      },
+      {
+        value: "individual-trusts",
+        text: "Add individual"
+      },
+      {
+        value: "ole-trusts",
+        text: "Add legal entity"
+      },
+      {
+        divider: "or"
+      },
+      {
+        value: "confirmed",
+        text: "I confirm that I have added all individuals and entities who are currently or have previously been involved in this trust."
+      }
+    ]
+  }) }}
 
-      {{ govukButton({
-        text: "Save and continue"
-      }) }}
+  {{ govukButton({
+    text: "Save and continue"
+  }) }}
 
-    </form>
+</form>
 
-  </div>
+
+</div>
 </div>
 
 {% endblock %}
