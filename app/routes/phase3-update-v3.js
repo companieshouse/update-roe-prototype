@@ -754,4 +754,73 @@ router.post('/v8/trusts/former-bo', function (req, res) {
 
 
 
+router.post('/add-title-numbers', function (req, res) {
+
+  const location = req.body.whereDoYouLive
+
+  if (location === 'england') {
+    res.redirect('/phase-3/update-v3/england-title-numbers-no-land')
+
+  } else if (location === 'scotland') {
+    res.redirect('/scotland-title-numbers')
+
+  } else if (location === 'northern-ireland') {
+    res.redirect('/phase-3/update-v3/ireland-no-land')
+
+  } else if (location === 'abroad') {
+    res.redirect('/phase-3/update-v3/')
+
+  } else {
+    res.redirect('/current-page')
+  }
+
+})
+
+
+router.post('/add-title-numbers-1', function (req, res) {
+
+  const location = req.body.whereDoYouLive
+
+  if (location === 'england') {
+    res.redirect('/phase-3/update-v3/england-title-numbers')
+
+  } else if (location === 'scotland') {
+    res.redirect('/scotland-title-numbers')
+
+  } else if (location === 'northern-ireland') {
+    res.redirect('/phase-3/update-v3/ireland-no-land')
+
+  } else if (location === 'abroad') {
+    res.redirect('/phase-3/update-v3/')
+
+  } else {
+    res.redirect('/current-page')
+  }
+
+})
+
+
+router.post('/add-title-numbers-2', function (req, res) {
+
+  const location = req.body.whereDoYouLive
+
+  if (location === 'england') {
+    res.redirect('/phase-3/update-v3/england-title-numbers')
+
+  } else if (location === 'scotland') {
+    res.redirect('/scotland-title-numbers')
+
+  } else if (location === 'northern-ireland') {
+    res.redirect('/phase-3/update-v3/ireland-folio-numbers')
+
+  } else if (location === 'abroad') {
+    res.redirect('/phase-3/update-v3/24-youre-about-to-review-beneficial-owner')
+
+  } else {
+    res.redirect('/current-page')
+  }
+
+})
+
+
 module.exports=router;

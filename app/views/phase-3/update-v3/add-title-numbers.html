@@ -14,8 +14,8 @@
 <div class="govuk-grid-row">
   <div class="govuk-grid-column-two-thirds">
 
-    <form class="form" action="../02a-bo-identified" method="get">
-
+   
+<form class="form" action="/property-location" method="post">
       <span class="govuk-caption-l">
         {{ data['overseas-name'] }} - {{ data['overseas-id'] }}
       </span>
@@ -33,7 +33,7 @@
   <fieldset class="govuk-fieldset">
     <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
       <h1 class="govuk-fieldset__heading">
-        Where do you live?
+        Add a reference number for UK land or property
       </h1>
     </legend>
     <div class="govuk-radios" data-module="govuk-radios">
@@ -69,8 +69,8 @@
         <div class="govuk-button-group">
 
           {{ govukButton({
-            text: "Continue",
-            href: "england-title-numbers"
+            text: "Continue"
+            
           }) }}
 
         </div>
