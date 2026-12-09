@@ -322,20 +322,7 @@ router.get( '/44-tell-us-about-the-former-beneficial-owner', function ( req, res
 }
 
 
-//40-individuals-or-entities-involved-in-the-trust
 
-
-router.post('/40-individuals-or-entities-involved-in-the-trust', function(request, response) {
-
-  var trustTypes = request.session.data['trustTypes']
-  if (trustTypes == "historical"){
-      response.redirect("/phase-3/update-v3/relevant-period/41-tell-us-about-the-former-beneficial-owner")
-  } if (trustTypes == "individual-trusts"){
-    response.redirect("/phase-3/update-v3/relevant-period/42-tell-us-about-the-individual")
-  } else {
-  response.redirect("/phase-3/update-v3/relevant-period/43-tell-us-about-the-legal-entity")
-  }
-})
 
 // XX-which-type-of-beneficiary-do-you-need-to-add
 
@@ -821,6 +808,42 @@ router.post('/add-title-numbers-2', function (req, res) {
   }
 
 })
+
+router.post('/phase-3/update-v3/before-you-start', function (req, res) {
+
+  const understood = req.body['understood-requirements']
+
+  if (understood === 'yes') {
+    res.redirect('/phase-3/update-v3/09-what-is-the-overseas-entity-id')
+  } else {
+    res.redirect('/phase-3/update-v3/08-before-you-start')
+  }
+
+})
+
+
+router.post('/phase-3/update-v3/40-individuals-or-entities-involved-in-the-trust', function (req, res) {
+
+  const trustTypes = req.body['trustTypes']
+
+  if (trustTypes === 'former-beneficial-owner') {
+    res.redirect('/phase-3/update-v3/41-tell-us-about-the-former-beneficial-owner')
+
+  } else if (trustTypes === 'individual-trusts') {
+    res.redirect('/phase-3/update-v3/42-tell-us-about-the-individual')
+
+  } else if (trustTypes === 'ole-trusts') {
+    res.redirect('/phase-3/update-v3/43-tell-us-about-the-legal-entity')
+
+  } else if (trustTypes === 'confirmed') {
+    res.redirect('/phase-3/update-v3/44-trusts-associated-with-the-overseas-entity')
+
+  } else {
+    res.redirect('back')
+  }
+
+})
+
 
 
 module.exports=router;

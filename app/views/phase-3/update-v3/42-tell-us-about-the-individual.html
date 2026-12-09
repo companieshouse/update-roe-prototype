@@ -91,38 +91,59 @@
           }
         }) }}
 
-        {{ govukRadios({
-          idPrefix: "trust-individual",
-          name: "trust-individual",
-          fieldset: {
-            legend: {
-              text: "What is their role within the trust?",
-              isPageHeading: false,
-              classes: "govuk-fieldset__legend--m"
-            }
-          },
-          items: [
-            {
-              value: "beneficiary",
-              text: "Beneficiary"
-            },
-            {
-              value: "settlor",
-              text: "Settlor"
-            },
-            {
-              value: "grantor",
-              text: "Grantor"
-            },
-            {
-              value: "interested",
-              text: "Interested person",
-              conditional: {
-        html: indintDateHtml
+
+        {% set beneficiaryStartDateHtml %}
+
+{{ govukDateInput({
+  id: "beneficiary-role-start-date",
+  namePrefix: "beneficiary-role-start-date",
+  fieldset: {
+    legend: {
+      text: "When did they start in this role?",
+      classes: "govuk-fieldset__legend--s"
+    }
+  },
+  hint: {
+    text: "For example, 27 3 2020"
+  }
+}) }}
+
+{% endset %}
+
+{{ govukRadios({
+  idPrefix: "trust-individual",
+  name: "trust-individual",
+  fieldset: {
+    legend: {
+      text: "What is their role within the trust?",
+      isPageHeading: false,
+      classes: "govuk-fieldset__legend--m"
+    }
+  },
+  items: [
+    {
+      value: "beneficiary",
+      text: "Beneficiary",
+      conditional: {
+        html: beneficiaryStartDateHtml
       }
-            }
-          ]
-        }) }}
+    },
+    {
+      value: "settlor",
+      text: "Settlor"
+    },
+    {
+      value: "grantor",
+      text: "Grantor"
+    },
+    {
+      value: "interested",
+      text: "Interested person"
+    }
+  ]
+}) }}
+
+    
 
         <div class="govuk-form-group">
            <label for="autocomplete-default" class="govuk-label--m">What is their nationality?</label>
@@ -445,9 +466,10 @@
 
 
 
-        {{ govukButton({
-          text: "Save and continue"
-        }) }}
+      {{ govukButton({
+  text: "Save and continue",
+  href: "/phase-3/update-v3//48-individuals-2"
+}) }}
 
       </form>
 

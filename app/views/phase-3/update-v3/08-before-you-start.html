@@ -40,37 +40,47 @@
 
  <h2 class="govuk-heading-m">Confirm you’ve understood the requirements </h2>
 
+  <form action="/phase-3/update-v3/before-you-start" method="post">
 
+  <div class="govuk-form-group">
 
-   <div class="govuk-form-group">
-  <fieldset class="govuk-fieldset" aria-describedby="waste-hint">
-    <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
-  
-    </legend>
-    <div class="govuk-checkboxes" data-module="govuk-checkboxes">
-      <div class="govuk-checkboxes__item">
-        <input class="govuk-checkboxes__input" id="waste" name="waste" type="checkbox" value="carcasses">
-        <label class="govuk-label govuk-checkboxes__label" for="waste">
-     <p>     I understand I need to provide:
-      <ul class="govuk-list govuk-list--bullet">
-        <li>references for any UK land or property owned by the overseas entity, or leased in Scotland</li>
-        <li>more information about settlors or grantors, and changes to beneficiary information (if there are trusts involved in the entity)</li>
-</ul>
+    <fieldset class="govuk-fieldset">
 
-        </label>
-      </div>
-    
-    </div>
-  </fieldset>
-</div>
+      <div class="govuk-checkboxes" data-module="govuk-checkboxes">
 
-  {{ govukButton({
-    text: "Continue",
-        href: "09-what-is-the-overseas-entity-id"
-  }) }}
+        <div class="govuk-checkboxes__item">
+
+          <input
+            class="govuk-checkboxes__input"
+            id="understood-requirements"
+            name="understood-requirements"
+            type="checkbox"
+            value="yes">
+
+          <label
+            class="govuk-label govuk-checkboxes__label"
+            for="understood-requirements">
+            I understand I need to provide:
+          </label>
 
         </div>
-      </form>
+
+      </div>
+
+      <ul class="govuk-list govuk-list--bullet govuk-!-margin-left-6">
+        <li>references for any UK land or property owned by the overseas entity, or leased in Scotland</li>
+        <li>more information about settlors or grantors, and changes to beneficiary information (if there are trusts involved in the entity)</li>
+      </ul>
+
+    </fieldset>
+
+  </div>
+
+  {{ govukButton({
+    text: "Continue"
+  }) }}
+
+</form>
 
   
   </div>
