@@ -44,53 +44,23 @@
         classes: "govuk-visually-hidden"
       }
     ],
-    rows: [
-      [
-        { text: "Joe Bloggs" },
-        { text: "Settlor" },
-        {
-          html: govukTag({
-            text: "Current",
-            classes: "govuk-tag--green"
-          })
-        },
-        {
-          html: '<a href="/register/trusts/trust-details-edit#involved">Change</a>',
-          format: "html",
-          visuallyHiddenText: "Joe Bloggs"
-        }
-      ],
-      [
-        { text: "Jane Wright" },
-        { text: "Trustee" },
-        {
-          html: govukTag({
-            text: "Former",
-            classes: "govuk-tag--orange"
-          })
-        },
-        {
-          html: '<a href="/register/trusts/trust-historical-beneficial-owner-edit">Change</a>',
-          format: "html",
-          visuallyHiddenText: "Jane Wright"
-        }
-      ],
-      [
-        { text: "Fred Lock" },
-        { text: "Beneficiary" },
-        {
-          html: govukTag({
-            text: "Current",
-            classes: "govuk-tag--green"
-          })
-        },
-        {
-          html: '<a href="44-tell-us-about-the-former-beneficial-owner">Change</a>',
-          format: "html",
-          visuallyHiddenText: "Fred Lock"
-        }
-      ]
-    ]
+rows: [
+  [
+    { text: "Rob Wilson" },
+    { text: "Beneficiary" },
+    {
+      html: govukTag({
+        text: "Former",
+        classes: "govuk-tag--orange"
+      })
+    },
+    {
+      html: '<a href="/register/trusts/trust-details-edit#involved">Change</a>',
+      format: "html",
+      visuallyHiddenText: "Rob Wilson"
+    }
+  ]
+]
   }) }}
 
   <h2 class="govuk-heading-m">
@@ -131,16 +101,16 @@
         {
           html: '<a href="/register/trusts/trust-details-edit#involved">Change</a>',
           format: "html",
-          visuallyHiddenText: "Acme Limited"
+          visuallyHiddenText: "ACME Limited"
         }
       ],
       [
         { text: "Salcombe Ltd" },
-        { text: "Grantor" },
+        { text: "Settlor" },
         {
           html: govukTag({
-            text: "Former",
-            classes: "govuk-tag--orange"
+            text: "Current",
+            classes: "govuk-tag--green"
           })
         },
         {
