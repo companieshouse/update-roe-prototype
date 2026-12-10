@@ -12,7 +12,7 @@
 <div class="govuk-grid-row">
     <div class="govuk-grid-column-two-thirds-from-desktop">
 
-  <span class="govuk-caption-l">{{ data['overseas-name'] }} - OE001485</span>
+
       <h1 class="govuk-heading-xl">Check your answers before submitting</h1>
 
 
@@ -457,11 +457,84 @@
       </dl>
 
  
+<!-- ********** UK LAND AND PROPERTY DETAILS ********** -->
 
+<h2 class="govuk-heading-l">UK land and property details</h2>
+
+<h3 class="govuk-heading-m">
+  Title numbers of all UK land or property owned by the overseas entity in England and Wales
+</h3>
+
+<dl class="govuk-summary-list govuk-!-margin-bottom-9">
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Title numbers
+    </dt>
+    <dd class="govuk-summary-list__value">
+      TE123765
+    </dd>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="#">
+        Change
+        <span class="govuk-visually-hidden">England and Wales title numbers</span>
+      </a>
+    </dd>
+  </div>
+</dl>
+
+<h3 class="govuk-heading-m">
+  Folio numbers of all UK land or property owned by the overseas entity in Northern Ireland
+</h3>
+
+<dl class="govuk-summary-list govuk-!-margin-bottom-9">
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Folio numbers
+    </dt>
+    <dd class="govuk-summary-list__value">
+      AN21789
+    </dd>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="#">
+        Change
+        <span class="govuk-visually-hidden">Northern Ireland folio numbers</span>
+      </a>
+    </dd>
+  </div>
+</dl>
 
 <!-- ********** STATEMENTS  ********** -->
 
+
+
+
  <h2 class="govuk-heading-l">Statement details</h2>
+
+  <h3 class="govuk-heading-m">Is the overseas entity the registered owner or leaseholder of UK land or property?</h3>
+          {{ govukSummaryList({
+            classes: 'govuk-!-margin-bottom-9',
+            rows: [
+            {
+              key: {
+                text: " Statement"
+              },
+              value: {
+                text: "Yes - the entity owns or leases UK land or property
+."
+              },
+              actions: {
+                items: [
+                  {
+                    href: "#",
+                    text: "Change",
+                    visuallyHiddenText: "Has the overseas entity identified any registrable beneficial owners?"
+                  }
+                ]
+              }
+            }
+            ]
+          }) }}
+
 
         <h3 class="govuk-heading-m">Has the overseas entity identified any registrable beneficial owners?</h3>
           {{ govukSummaryList({
@@ -1882,67 +1955,8 @@
      }
      ]
    }) }}
-<h2 class="govuk-heading-l">  Title numbers of all UK Land or property owned by the overseas entity in England and Wales</h2>
 
-<dl class="govuk-summary-list govuk-!-margin-bottom-9">
-  <div class="govuk-summary-list__row">
-    <dt class="govuk-summary-list__key">
-    Title numbers
-    </dt>
 
-    <dd class="govuk-summary-list__value">
-      NGL529847<br>
-      CYM84573
-    </dd>
-
-    <dd class="govuk-summary-list__actions">
-      <a class="govuk-link" href="#">
-        Change
-        <span class="govuk-visually-hidden"> title numbers</span>
-      </a>
-    </dd>
-  </div>
-</dl>
-<h2 class="govuk-heading-l">  Title numbers of all UK Land or property owned by the overseas entity in Scotland</h2>
-
-<dl class="govuk-summary-list govuk-!-margin-bottom-9">
-  <div class="govuk-summary-list__row">
-    <dt class="govuk-summary-list__key">
-    Title numbers
-    </dt>
-
-    <dd class="govuk-summary-list__value">
-      FIF231984
-    </dd>
-
-    <dd class="govuk-summary-list__actions">
-      <a class="govuk-link" href="#">
-        Change
-        <span class="govuk-visually-hidden"> title numbers</span>
-      </a>
-    </dd>
-  </div>
-</dl>
-<h2 class="govuk-heading-l">Folio numbers of all UK Land or property owned by the overseas entity in Northern Ireland</h2>
-
-<dl class="govuk-summary-list govuk-!-margin-bottom-9">
-  <div class="govuk-summary-list__row">
-    <dt class="govuk-summary-list__key">
-    Folio numbers
-    </dt>
-
-    <dd class="govuk-summary-list__value">
-      AN21789
-    </dd>
-
-    <dd class="govuk-summary-list__actions">
-      <a class="govuk-link" href="#">
-        Change
-        <span class="govuk-visually-hidden"> title numbers</span>
-      </a>
-    </dd>
-  </div>
-</dl>
 
       <form method="post">
 
