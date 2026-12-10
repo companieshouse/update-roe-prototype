@@ -536,54 +536,9 @@
           }) }}
 
 
-        <h3 class="govuk-heading-m">Has the overseas entity identified any registrable beneficial owners?</h3>
-          {{ govukSummaryList({
-            classes: 'govuk-!-margin-bottom-9',
-            rows: [
-            {
-              key: {
-                text: " Statement"
-              },
-              value: {
-                text: "All beneficial owners have been identified and all required information has been provided."
-              },
-              actions: {
-                items: [
-                  {
-                    href: "#",
-                    text: "Change",
-                    visuallyHiddenText: "Has the overseas entity identified any registrable beneficial owners?"
-                  }
-                ]
-              }
-            }
-            ]
-          }) }}
 
-        <h3 class="govuk-heading-m">Has anyone become or ceased to be a registrable beneficial owner during the update period?</h3>
-          {{ govukSummaryList({
-            classes: 'govuk-!-margin-bottom-9',
-            rows: [
-            {
-              key: {
-                text: " Statement"
-              },
-              value: {
-                text: "
-                The entity has reasonable cause to believe that at least one person has become or ceased to be a registrable beneficial owner during the update period."
-              },
-              actions: {
-                items: [
-                  {
-                    href: "#",
-                    text: "Change",
-                    visuallyHiddenText: "Has anyone become or ceased to be a registrable beneficial owner during the update period?"
-                  }
-                ]
-              }
-            }
-            ]
-          }) }}
+
+
 
 
 
@@ -927,20 +882,7 @@
           </dd>
         </div>
 
-                <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-            Date it became a beneficial owner
-          </dt>
-          <dd class="govuk-summary-list__value">
-            <p>26 July 2019</p>
-          </dd>
-          <dd class="govuk-summary-list__actions">
-            {# <a href="/register/beneficial-owner-other">
-              Change
-              <span class="govuk-visually-hidden"> Corporate beneficial owner Sugar Holdings date it became a beneficial owner</span>
-            </a> #}
-          </dd>
-        </div>
+            
         <div class="govuk-summary-list__row">
         <dt class="govuk-summary-list__key">
           Is it still a beneficial owner?
@@ -2143,8 +2085,9 @@
       ]
     }) }}
 
-      <h3 class="govuk-heading-m">Individuals or entities associated with the Trust</h3>
+      <h3 class="govuk-heading-l">Individuals or entities associated with the Trust</h3>
 
+   <h3 class="govuk-heading-m">Trustees</h3>
 
   <dl class="govuk-summary-list govuk-!-margin-bottom-9">
         <div class="govuk-summary-list__row">
@@ -2257,6 +2200,9 @@
       </div>
         </dl> 
 
+
+          <h3 class="govuk-heading-m">Beneficiaries</h3>
+ 
   <dl class="govuk-summary-list govuk-!-margin-bottom-9">
         <div class="govuk-summary-list__row">
           <dt class="govuk-summary-list__key">
@@ -2367,6 +2313,8 @@
         </dd>
       </div>
         </dl> 
+
+<h3 class="govuk-heading-m">Settlors</h3>
 
       <dl class="govuk-summary-list govuk-!-margin-bottom-9">
         <div class="govuk-summary-list__row">
@@ -2479,31 +2427,24 @@
       </div>
         </dl> 
 
-           {{ govukSummaryList({
-     classes: 'govuk-!-margin-bottom-9',
-     rows: [
-     {
-       key: {
-         text: " Statement"
-       },
-       value: {
-         text: "I confirm that I have added all individuals and entities who are currently or have previously been involved in this trust."
-       },
-       actions: {
-         items: [
-           {
-             href: "#",
-             text: "Change",
-             visuallyHiddenText: "Has the overseas entity identified any registrable beneficial owners?"
-           }
-         ]
-       }
-     }
-     ]
-   }) }}
+         
 
-      <h3 class="govuk-heading-m">Beneficial owners Salcombe Limited</h3>
+      <h3 class="govuk-heading-m">Beneficial owners of legal entity settlor or grantors</h3>
       <dl class="govuk-summary-list govuk-!-margin-bottom-9">
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            Relevant Legal Entity
+          </dt>
+          <dd class="govuk-summary-list__value">
+            <p>Salcombe Ltd</p>
+          </dd>
+          <dd class="govuk-summary-list__actions">
+            <a href="/register/beneficial-owner-other">
+              Change
+              <span class="govuk-visually-hidden"> Corporate beneficial owner Sugar Holdings name</span>
+            </a>
+          </dd>
+        </div>
         <div class="govuk-summary-list__row">
           <dt class="govuk-summary-list__key">
             Name
@@ -2615,7 +2556,37 @@
         </dl> 
 
 
+  
+      <!-- ********** STATEMENTS  ********** -->
 
+ <h2 class="govuk-heading-l">Statement details</h2>
+
+
+ <h3 class="govuk-heading-m">Have all individuals or entities associated with the trust been disclosed?</h3>
+   {{ govukSummaryList({
+     classes: 'govuk-!-margin-bottom-9',
+     rows: [
+     {
+       key: {
+         text: " Statement"
+       },
+       value: {
+         text: "	I confirm that I have added all individuals and entities who are currently or have previously been involved in this trust."
+       },
+       actions: {
+         items: [
+           {
+             href: "#",
+             text: "Change",
+             visuallyHiddenText: "Has the overseas entity identified any registrable beneficial owners?"
+           }
+         ]
+       }
+     }
+     ]
+   }) }}
+
+ <h3 class="govuk-heading-m">Has the overseas entity identified all beneficial owners connected to legal entity settlor or grantors?</h3>
    {{ govukSummaryList({
      classes: 'govuk-!-margin-bottom-9',
      rows: [
@@ -2638,11 +2609,6 @@
      }
      ]
    }) }}
-
-  
-      <!-- ********** STATEMENTS  ********** -->
-
- <h2 class="govuk-heading-l">Statement details</h2>
 
  <h3 class="govuk-heading-m">Has the overseas entity identified any registrable beneficial owners?</h3>
    {{ govukSummaryList({
