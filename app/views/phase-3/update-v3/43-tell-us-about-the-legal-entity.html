@@ -37,8 +37,6 @@
         }) }}
         {% endset -%}
 
-
-
         {{ govukInput({
           label: {
             text: "What is its name?",
@@ -46,7 +44,8 @@
             isPageHeading: false
           },
           id: "corp-name",
-          name: "corp-name"
+          name: "corp-name",
+          value: "Salcombe limited"
         }) }}
 
         {{ govukRadios({
@@ -66,7 +65,8 @@
             },
             {
               value: "settlor",
-              text: "Settlor"
+              text: "Settlor",
+              checked: true
             },
             {
               value: "grantor",
@@ -76,12 +76,11 @@
               value: "interested",
               text: "Interested person",
               conditional: {
-        html: entityDateHtml
-      }
+                html: entityDateHtml
+              }
             }
           ]
         }) }}
-
 
         {% call govukFieldset({
           legend: {
@@ -99,7 +98,8 @@
            text: "For example, 'Saron House', '116' or 'Unit 37a'"
          },
           id: "principal-address-property-name-number",
-          name: "principal-address-property-name-number"
+          name: "principal-address-property-name-number",
+          value: "Crane House"
         }) }}
 
         {{ govukInput({
@@ -109,7 +109,8 @@
           classes: "govuk-!-width-two-thirds",
           id: "principal-address-line-1",
           name: "principal-address-line-1",
-          autocomplete: "address-line1"
+          autocomplete: "address-line1",
+          value: "Ivor Street"
         }) }}
 
         {{ govukInput({
@@ -128,7 +129,8 @@
           },
           classes: "govuk-!-width-two-thirds",
           id: "principal-address-city-town",
-          name: "principal-address-city-town"
+          name: "principal-address-city-town",
+          value: "New York"
         }) }}
 
         {{ govukInput({
@@ -142,10 +144,7 @@
 
         <div class="govuk-form-group">
            <label for="autocomplete-default" class="govuk-label">Country</label>
-          {# <p class="govuk-hint">Start typing a country, then choose from the list</p> #}
 
-          
-          
 {{ govukSelect({
   id: "country",
   name: "country",
@@ -160,8 +159,7 @@
     },
     {
       value: "albania",
-      text: "Albania",
-      selected: true
+      text: "Albania"
     },
     {
       value: "algeria",
@@ -169,12 +167,12 @@
     },
     {
       value: "america",
-      text: "America"
+      text: "America",
+      selected: true
     }
   ]
 }) }}
-          
- 
+
         </div>
 
         {{ govukInput({
@@ -247,7 +245,6 @@
           name: "service-address-state"
         }) }}
 
-          
 {{ govukSelect({
   id: "country",
   name: "country",
@@ -261,8 +258,7 @@
     },
     {
       value: "albania",
-      text: "Albania",
-      selected: true
+      text: "Albania"
     },
     {
       value: "algeria",
@@ -270,11 +266,11 @@
     },
     {
       value: "america",
-      text: "America"
+      text: "America",
+      selected: true
     }
   ]
 }) }}
-          
 
         {{ govukInput({
           label: {
@@ -303,21 +299,18 @@
           items: [
             {
               value: "yes",
-              text: "Yes"
+              text: "Yes",
+              checked: true
             },
             {
               value: "no",
               text: "No",
               conditional: {
-        html: serviceAddressHtml
-        }
+                html: serviceAddressHtml
+              }
             }
           ]
         }) }}
-
-
-
-
 
           {{ govukInput({
             label: {
@@ -329,7 +322,8 @@
              text: "For example, limited company"
            },
             id: "beneficiary-ole-legal-form",
-            name: "beneficiary-ole-legal-form"
+            name: "beneficiary-ole-legal-form",
+            value: "Limited company"
           }) }}
 
                   {{ govukInput({
@@ -342,82 +336,9 @@
                      text: "This is the law that the entity operates under."
                    },
                     id: "beneficiary-ole-governing-law",
-                    name: "beneficiary-ole-governing-law"
+                    name: "beneficiary-ole-governing-law",
+                    value: "American law"
                   }) }}
-
-
-
-
-
-
-
-
-
-
-<!---
-
-
-
-          {% set PublicRegisterHtml %}
-          {{ govukInput({
-            id: "beneficiary-ole-public-register-name",
-            name: "beneficiary-ole-public-register-name",
-            hint: {
-             text: "Include its jurisdiction. For example, Hong Kong or State of Delaware."
-           },
-            label: {
-              text: "Name of register"
-            }
-          }) }}
-          {{ govukInput({
-            id: "beneficiary-ole-public-register-number",
-            name: "beneficiary-ole-public-register-number",
-            classes: "govuk-!-width-one-half",
-            label: {
-              text: "Entity’s registration number"
-            }
-          }) }}
-          {% endset -%}
-
-          {{ govukRadios({
-            idPrefix: "beneficiary-ole-public-register",
-            name: "beneficiary-ole-public-register",
-            fieldset: {
-              legend: {
-                text: "Is it already on a public register in the country it was formed in?",
-                isPageHeading: false,
-                classes: "govuk-fieldset__legend--m"
-              }
-            },
-            items: [
-              {
-                value: "yes",
-                text: "Yes",
-                conditional: {
-                  html: PublicRegisterHtml
-                }
-              },
-              {
-                value: "no",
-                text: "No",
-                conditional: {
-                  html: phoneHtml
-                }
-              }
-            ]
-          }) }}
-
-
-
-
-
-
-
--->
-
-
-
-
 
 {% set olePublicRegisterHtml %}
 {% if erroroleRegisterName == true %}
@@ -505,8 +426,6 @@
 {% endif %}
 {% endset -%}
 
-
-
 {% if errorolePublicRegister == true %}
 {{ govukRadios({
   idPrefix: "beneficiary-ole-public-register",
@@ -528,7 +447,8 @@
     },
     {
       value: "no",
-      text: "No"
+      text: "No",
+      checked: true
     }
   ],
   errorMessage: {
@@ -536,33 +456,6 @@
         }
 }) }}
 {% else %}
-{% if olePublicRegister === 'yes' %}
-{{ govukRadios({
-  idPrefix: "beneficiary-ole-public-register",
-  name: "beneficiary-ole-public-register",
-  fieldset: {
-    legend: {
-      text: "Is it already on a public register in the country it was formed in?",
-      isPageHeading: false,
-      classes: "govuk-fieldset__legend--m"
-    }
-  },
-  items: [
-    {
-      value: "yes",
-      text: "Yes",
-      checked: true,
-      conditional: {
-        html: olePublicRegisterHtml
-      }
-    },
-    {
-      value: "no",
-      text: "No"
-    }
-  ]
-}) }}
-{% elseif olePublicRegister === 'no' %}
 {{ govukRadios({
   idPrefix: "beneficiary-ole-public-register",
   name: "beneficiary-ole-public-register",
@@ -588,33 +481,54 @@
     }
   ]
 }) }}
-{% else %}
-{{ govukRadios({
-  idPrefix: "beneficiary-ole-public-register",
-  name: "beneficiary-ole-public-register",
-  fieldset: {
-    legend: {
-      text: "Is it already on a public register in the country it was formed in?",
-      isPageHeading: false,
-      classes: "govuk-fieldset__legend--m"
-    }
-  },
-  items: [
-    {
-      value: "yes",
-      text: "Yes",
-      conditional: {
-        html: olePublicRegisterHtml
-      }
-    },
-    {
-      value: "no",
-      text: "No"
-    }
-  ]
-}) }}
 {% endif %}
-{% endif %}
+
+<!-- Still involved -->
+        <!-- html for following radio -->
+        {% set trusteeCeasedHtml %}
+        {{ govukDateInput({
+          id: "trustee-ceased",
+          namePrefix: "trustee-ceased",
+          fieldset: {
+            legend: {
+              text: "Date it ceased to be involved in the trust",
+              isPageHeading: true,
+              classes: "govuk-fieldset__legend--s"
+            }
+          },
+          hint: {
+            text: "For example, 27 1 2023"
+          }
+        }) }}
+        {% endset -%}
+
+
+        <!-- still involved radio -->
+      
+          {{ govukRadios({
+            name: "bo-ceased",
+            fieldset: {
+              legend: {
+                text: "Is it still involved in the trust?",
+                isPageHeading: true,
+                classes: "govuk-fieldset__legend--m"
+              }
+            },
+            items: [
+              {
+                value: "yes",
+                text: "Yes"
+              },
+              {
+                value: "no",
+                text: "No",
+                      conditional: {
+                  html: trusteeCeasedHtml
+                }
+                
+              }
+            ]
+          }) }}
 
 
 
@@ -625,7 +539,6 @@
                       <p>We will not show any of the information you provide on this screen on the public Register of Overseas Entities. However, we may share it with HMRC.</p>
                         '
           }) }}
-
 
         {{ govukButton({
           text: "Save and continue"

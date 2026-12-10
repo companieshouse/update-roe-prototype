@@ -13,8 +13,8 @@
 
   <div class="govuk-grid-row">
     <div class="govuk-grid-column-two-thirds">
-<span class="govuk-caption-xl">Managing officer</span>
-      <h1 class="govuk-heading-xl govuk-!-margin-0">Tell us about the individual person</h1>
+<span class="govuk-caption-xl">Salcombe Limited</span>
+      <h1 class="govuk-heading-xl govuk-!-margin-0">Tell us about the beneficial owner who is an individual person</h1>
       <p class="  govuk-!-margin-bottom-5 govuk-!-margin-top-5">You can add more later.</p>
       <form class="form"  action="ben-owner-individual" method="post">
 
@@ -442,163 +442,14 @@
           <div id="occupation" name="occupation" class="autocomplete-wrapper"></div>
         </div> #}
 
-        {{ govukInput({
-          label: {
-            text: "What is their occupation? (If applicable)",
-            classes: "govuk-label--m",
-            isPageHeading: false
-          },
-          hint: {
-          html: 'Start typing an occupation, then choose from the list. If their occupation is not shown, you can enter it directly into the box. <br> If they do not have an occupation, enter 	&#39;None&#39;.'
-        },
-          id: "mo-individual-first-name",
-          name: "mo-individual-first-name",
-          value: moIndFirstName
-        }) }}
-
-
-
-
-        {{ govukTextarea({
-          label: {
-            text: "Describe their role and responsibilities in relation to the entity",
-            classes: "govuk-label--m",
-            isPageHeading: false
-          },
-          id: "officer-responsibilities",
-          name: "officer-responsibilities"
-        }) }}
-
-
-
-
-
-
-
-        <!-- START DATE -->
-
-
-        {{ govukDateInput({
-          id: "mo-startdate",
-          namePrefix: "mo-startdate",
-          fieldset: {
-            legend: {
-              text: "When did they become a managing officer for the overseas entity?",
-              isPageHeading: false,
-              classes: "govuk-fieldset__legend--m"
-            }
-          },
-          hint: {
-            text: "For example, 27 9 2022"
-          },
-          items: [
-    {
-      classes: "govuk-input--width-2",
-      name: "day",
-      value: startDay
-    },
-    {
-      classes: "govuk-input--width-2",
-      name: "month",
-      value: startMonth
-    },
-    {
-      classes: "govuk-input--width-4",
-      name: "year",
-      value: startYear
-    }
-  ]
-        }) }}
-
-        <!-- STILL A MANAGING OFFICER? -->
-
-
-{% set moCeasedHtml %}
-{{ govukDateInput({
-  id: "mo-ceased",
-  namePrefix: "mo-ceased",
-  fieldset: {
-    legend: {
-      text: "Date they stopped being a managing officer",
-      isPageHeading: true,
-      classes: "govuk-fieldset__legend--s"
-    }
-  },
-  hint: {
-    text: "For example, 27 1 2023"
-  }
-}) }}
-{% endset -%} 
-
-
-
-
-{% if errorMoCeased %}
-{{ govukRadios({
-  name: "moActive",
-  id: "mo-ceased",
-  fieldset: {
-    legend: {
-      text: "Are they still a managing officer for the overseas entity?",
-      isPageHeading: true,
-              classes: "govuk-fieldset__legend--s"
-    }
-  },
-            errorMessage: {
-                    text: "Select yes if they are still a managing officer"
-                  },
-  items: [
-    {
-      value: "yes",
-      text: "Yes"
-    },
-    {
-      value: "no",
-      text: "No",
-                      conditional: {
-                  html: moCeasedHtml
-                }
-    }
-  ]
-}) }}
-
-
-{% else %}
-{{ govukRadios({
-  name: "moActive",
-  id: "mo-ceased",
-  fieldset: {
-    legend: {
-      text: "Are they still a managing officer for the overseas entity?",
-      isPageHeading: true,
-      classes: "govuk-fieldset__legend--m"
-    }
-  },
-  items: [
-    {
-      value: "yes",
-      text: "Yes"
-    },
-    {
-      value: "no",
-      text: "No",
-                      conditional: {
-                  html: moCeasedHtml
-                }
-    }
-  ]
-}) }}
-{% endif %}
-
-
-
+        
 
 
         {{ govukInsetText({
           html: '
                     <h2 class="govuk-heading-m">What information we&#39;ll show on the public register</h2>
-                    <p>We will not show the managing officer’s home address unless it is the same as their correspondence address. We’ll only show the month and year of their date of birth.</p>
-                    <p>We will show all other information you provide in this section on the public Register of Overseas Entities.</p>
+                    <p>Content tbc.</p>
+
                 '
         }) }}
 

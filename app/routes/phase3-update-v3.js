@@ -346,7 +346,7 @@ router.post('/phase-3/update-v3/beneficial-owner-details-option-check', function
 
 router.post('/phase-3/update-v3/ben-owner-individual', function(request, response) {
 
-  response.redirect("beneficial-owner-details-option-check");
+  response.redirect("bo-detail-2");
 
 })
 
