@@ -18,10 +18,6 @@
       <p class="  govuk-!-margin-bottom-5 govuk-!-margin-top-5">You can add more later.</p>
       <form class="form"  action="ben-owner-individual" method="post">
 
-{{ govukDetails({
-  summaryText: "How to complete this section if they are no longer a managing officer",
-  text: "If they have become and then stopped being a managing officer during this update period, you need to enter information that is correct as at the date they stopped being one."
-}) }}
 
 
         {{ govukInput({
@@ -360,14 +356,14 @@
             }
           },
            hint: {
-    text: "This is also known as a service address."
+    text: ""
   },
           items: [
             {
               value: "yes",
               text: "Yes",
               hint: {
-                text: "The managing officer's home address would be shown on the public register as the correspondence address."
+                text: ""
               }
             },
             {
@@ -411,7 +407,7 @@
                         name: "officer-stop",
                         fieldset: {
                           legend: {
-                            text: "Did they stop being a managing officer after the overseas entity disposed of property or land?",
+                            
                             isPageHeading: false,
                             classes: "govuk-fieldset__legend--m"
                           }
@@ -448,7 +444,7 @@
         {{ govukInsetText({
           html: '
                     <h2 class="govuk-heading-m">What information we&#39;ll show on the public register</h2>
-                    <p>Content tbc.</p>
+                    <p>We will not show any of the information you provide on the public Register of Overseas Entities. However, we may share it with HMRC.</p>
 
                 '
         }) }}
