@@ -46,6 +46,21 @@
     ],
 rows: [
   [
+    { text: "Rebecca Cann" },
+    { text: "Grantor" },
+    {
+      html: govukTag({
+        text: "Current",
+        classes: "govuk-tag--green"
+      })
+    },
+    {
+      html: '<a href="/register/trusts/trust-details-edit#involved">Change</a>',
+      format: "html",
+      visuallyHiddenText: "Rob Wilson"
+    }
+  ],
+    [
     { text: "Rob Wilson" },
     { text: "Beneficiary" },
     {

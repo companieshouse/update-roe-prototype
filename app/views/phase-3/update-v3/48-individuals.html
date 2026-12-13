@@ -13,7 +13,7 @@
   <div class="govuk-grid-row">
     <div class="govuk-grid-column-two-thirds">
 
-      <span class="govuk-caption-l">{{ data['trust-name'] }}</span>
+            <span class="govuk-caption-l">{{ data['trust-name'] }}</span>
       <h1 class="govuk-heading-xl">Review individuals</h1>
       <table class="govuk-table">
         <caption class="govuk-table__caption govuk-table__caption--m">Individuals associated with this trust</caption>
@@ -21,15 +21,17 @@
           <tr class="govuk-table__row">
             <th scope="col" class="govuk-table__header">Name</th>
             <th scope="col" class="govuk-table__header">Role</th>
-            <th scope="col" class="govuk-table__header">Change</th>
+            <th scope="col" class="govuk-table__header"></th>
           </tr>
         </thead>
         <tbody class="govuk-table__body">
-       
+          <tr class="govuk-table__row">
+            <th scope="row" class="govuk-table__header">Rebecca Cann</th>
+            <td class="govuk-table__cell">Grantor</td>
+            <td class="govuk-table__cell"><a href="#">Change</a></td>
+          </tr>
         </tbody>
       </table>
-
-      <p class="govuk-body">There are no individuals currently associated with this trust.</p>
       <br>
 
       {% from "govuk/components/button/macro.njk" import govukButton %}
