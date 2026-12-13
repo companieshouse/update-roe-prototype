@@ -536,54 +536,9 @@
           }) }}
 
 
-        <h3 class="govuk-heading-m">Has the overseas entity identified any registrable beneficial owners?</h3>
-          {{ govukSummaryList({
-            classes: 'govuk-!-margin-bottom-9',
-            rows: [
-            {
-              key: {
-                text: " Statement"
-              },
-              value: {
-                text: "All beneficial owners have been identified and all required information has been provided."
-              },
-              actions: {
-                items: [
-                  {
-                    href: "#",
-                    text: "Change",
-                    visuallyHiddenText: "Has the overseas entity identified any registrable beneficial owners?"
-                  }
-                ]
-              }
-            }
-            ]
-          }) }}
 
-        <h3 class="govuk-heading-m">Has anyone become or ceased to be a registrable beneficial owner during the update period?</h3>
-          {{ govukSummaryList({
-            classes: 'govuk-!-margin-bottom-9',
-            rows: [
-            {
-              key: {
-                text: " Statement"
-              },
-              value: {
-                text: "
-                The entity has reasonable cause to believe that at least one person has become or ceased to be a registrable beneficial owner during the update period."
-              },
-              actions: {
-                items: [
-                  {
-                    href: "#",
-                    text: "Change",
-                    visuallyHiddenText: "Has anyone become or ceased to be a registrable beneficial owner during the update period?"
-                  }
-                ]
-              }
-            }
-            ]
-          }) }}
+
+
 
 
 
@@ -927,20 +882,7 @@
           </dd>
         </div>
 
-                <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-            Date it became a beneficial owner
-          </dt>
-          <dd class="govuk-summary-list__value">
-            <p>26 July 2019</p>
-          </dd>
-          <dd class="govuk-summary-list__actions">
-            {# <a href="/register/beneficial-owner-other">
-              Change
-              <span class="govuk-visually-hidden"> Corporate beneficial owner Sugar Holdings date it became a beneficial owner</span>
-            </a> #}
-          </dd>
-        </div>
+            
         <div class="govuk-summary-list__row">
         <dt class="govuk-summary-list__key">
           Is it still a beneficial owner?
@@ -957,479 +899,720 @@
       </div>
         </dl> 
 
+<!-- ********** TRUSTS IN THE UPDATE PERIOD ********** -->
+
+<h2 class="govuk-heading-l govuk-!-margin-top-9">
+  Trusts in the Update period
+</h2>
+
+<h3 class="govuk-heading-m">
+  Test
+</h3>
+
+{{ govukSummaryList({
+  classes: 'govuk-!-margin-bottom-9',
+  rows: [
+    {
+      key: {
+        text: "Trust name"
+      },
+      value: {
+        text: "Islands Trust"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "trust name"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Date the trust was created"
+      },
+      value: {
+        text: "01 January 2016"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "date the trust was created"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Beneficial owners involved in the trust"
+      },
+      value: {
+        html: '<ul class="govuk-list govuk-list--bullet"><li>ACME Ltd</li></ul>'
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "beneficial owners involved in the trust"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Is the trust still involved in the overseas entity?"
+      },
+      value: {
+        text: "Yes"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "whether the trust is still involved in the overseas entity"
+          }
+        ]
+      }
+    }
+  ]
+}) }}
+
+ <h3 class="govuk-heading-m">Has the overseas entity identified all beneficiaries associated with this trust?</h3>
+   {{ govukSummaryList({
+     classes: 'govuk-!-margin-bottom-9',
+     rows: [
+     {
+       key: {
+         text: " Statement"
+       },
+       value: {
+         text: "The entity has reasonable cause to believe that at least one person became or ceased to be a beneficiary under the trust at a time during the update period when the trustee was a registrable beneficial owner of the overseas entity."
+       },
+       actions: {
+         items: [
+           {
+             href: "#",
+             text: "Change",
+             visuallyHiddenText: "Has the overseas entity identified any registrable beneficial owners?"
+           }
+         ]
+       }
+     }
+     ]
+   }) }}
 
 
-<!-- ********** GOV OR PUBLIC AUTHORITY BENEFICIAL OWNER  ********** -->
+<!-- ********** FIRST INDIVIDUAL ********** -->
 
-    <!-- <h3 class="govuk-heading-m">Government or public authority beneficial owner</h3>
-        <dl class="govuk-summary-list govuk-!-margin-bottom-9">
-          <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">
-              Name
-            </dt>
-            <dd class="govuk-summary-list__value">
-              <p>AMK Department</p>
-            </dd>
-            <dd class="govuk-summary-list__actions">
-              <a href="/register/beneficial-owner-other">
-                Change
-                <span class="govuk-visually-hidden">Government or public authority beneficial Example public authority owner name</span>
-              </a>
-            </dd>
-          </div>
-          <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">
-              Principal or registered office address
-            </dt>
-            <dd class="govuk-summary-list__value">
-              Suite 104-228
-            <br>Building 28
-            <br>Dubai Investment Park 1
-            <br>Dubai
-            <br> United Arab Emirates
-            </dd>
-            <dd class="govuk-summary-list__actions">
-              <a href="/register/beneficial-owner-other">
-                Change
-                <span class="govuk-visually-hidden"> Government or public authority beneficial Example public authority owner principal or registered office address</span>
-              </a>
-            </dd>
-          </div>
-          <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">
-              Correspondence address
-            </dt>
-            <dd class="govuk-summary-list__value">
-              The correspondence address is the same as the principal or registered office address
-            </dd>
-            <dd class="govuk-summary-list__actions">
-              <a href="/register/beneficial-owner-other">
-                Change
-                <span class="govuk-visually-hidden">Government or public authority beneficial Example public authority owner correspondence address</span>
-              </a>
-            </dd>
-          </div>
-          <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">
-            Legal form
-            </dt>
-            <dd class="govuk-summary-list__value">
-              <p>Association</p>
-            </dd>
-            <dd class="govuk-summary-list__actions">
-              <a href="/register/beneficial-owner-other">
-                Change
-                <span class="govuk-visually-hidden"> Government or public authority beneficial Example public authority owner  Legal form</span>
-              </a>
-            </dd>
-          </div>
-          <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">
-              Governing law
-            </dt>
-            <dd class="govuk-summary-list__value">
-              <p>United Arab Emirates law</p>
-            </dd>
-            <dd class="govuk-summary-list__actions">
-              <a href="/register/beneficial-owner-other">
-                Change
-                <span class="govuk-visually-hidden"> Government or public authority beneficial Example public authority owner governing law</span>
-              </a>
-            </dd>
-          </div>
-          <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">
-              Nature of control
-            </dt>
-            <dd class="govuk-summary-list__value">
-              The beneficial owner:
+<h3 class="govuk-heading-m govuk-!-margin-top-7">
+  Individual for Islands Trust
+</h3>
 
-              <ul class="govuk-list govuk-list--bullet">
-                <li>holds, directly or indirectly, more than 25% of the shares in the entity</li>
-              </ul>
-              The beneficial owner is a member of a firm that is not a legal person under its governing law, and:
-
-              <ul class="govuk-list govuk-list--bullet">
-                <li>the members of that firm (in their capacity as such) hold the right, directly or indirectly, to appoint or remove a majority of the board of directors of the company</li>
-              </ul>
-                      </dd>
-            <dd class="govuk-summary-list__actions">
-              <a href="/register/beneficial-owner-other">
-                Change
-                <span class="govuk-visually-hidden"> Government or public authority beneficial Example public authority owner nature of control</span>
-              </a>
-            </dd>
-          </div>
-          <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">
-              Is it on the UK sanctions list?
-            </dt>
-            <dd class="govuk-summary-list__value">
-              <p>No</p>
-            </dd>
-            <dd class="govuk-summary-list__actions">
-              <a href="/register/beneficial-owner-other">
-                Change
-                <span class="govuk-visually-hidden">Corporate beneficial owner Sugar Holdings- is it on the sanctions list</span>
-              </a>
-            </dd>
-                 </div>
-             <div class="govuk-summary-list__row">
-            <dt class="govuk-summary-list__key">
-              Date it became a beneficial owner
-            </dt>
-            <dd class="govuk-summary-list__value">
-              <p>6 August 2021</p>
-            </dd>
-            <dd class="govuk-summary-list__actions">
-              <a href="/register/beneficial-owner-other">
-                Change
-                <span class="govuk-visually-hidden">Government or public authority beneficial Example public authority owner date it became a beneficial owner</span>
-              </a>
-            </dd>
-          </div>
-                  <div class="govuk-summary-list__row">
-        <dt class="govuk-summary-list__key">
-          Is it still a beneficial owner?
-        </dt>
-        <dd class="govuk-summary-list__value">
-          <p>Yes</p>
-        </dd>
-        <dd class="govuk-summary-list__actions">
-          <a href="/register/beneficial-owner-individual">
-            Change
-            <span class="govuk-visually-hidden"> Individual beneficial owner AMK Department Is it still a beneficial owner?</span>
-          </a>
-        </dd>
-      </div>
-
-          </dl> -->
-
-
-
-
-<!-- ********** INDIVIDUAL MANAGING OFFICER  ********** -->
-
-      <!-- <h2 class="govuk-heading-l">Managing officers you have reviewed</h2>
-
-      <h3 class="govuk-heading-m">Individual managing officer</h3>
-      <dl class="govuk-summary-list govuk-!-margin-bottom-9">
-        <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-            First name
-          </dt>
-          <dd class="govuk-summary-list__value">
-            <p>Jane</p>
-          </dd>
-          <dd class="govuk-summary-list__actions">
-            <a href="/register/managing-officer">
-              Change
-              <span class="govuk-visually-hidden"> Individual managing officer John Smith first name</span>
-            </a>
-          </dd>
-        </div>
-        <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-            Last name
-          </dt>
-          <dd class="govuk-summary-list__value">
-            <p>Doe</p>
-          </dd>
-          <dd class="govuk-summary-list__actions">
-            <a href="/register/managing-officer">
-              Change
-              <span class="govuk-visually-hidden"> Individual managing officer John Smith last name</span>
-            </a>
-          </dd>
-        </div>
-        <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-            Former names
-          </dt>
-          <dd class="govuk-summary-list__value">
-            <p>Jane Bloggs</p>
-          </dd>
-          <dd class="govuk-summary-list__actions">
-            <a href="/register/managing-officer">
-              Change
-              <span class="govuk-visually-hidden">  Individual managing officer John Smith former names</span>
-            </a>
-          </dd>
-        </div>
-        <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-            Born
-          </dt>
-          <dd class="govuk-summary-list__value">
-            <p>January 1981</p>
-          </dd>
-          {# <dd class="govuk-summary-list__actions">
-            <a href="/register/managing-officer">
-              Change
-              <span class="govuk-visually-hidden">  Individual managing officer John Smith date of birth</span>
-            </a>
-          </dd> #}
-        </div>
-        <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-            Nationality
-          </dt>
-          <dd class="govuk-summary-list__value">
-            <p>British</p>
-          </dd>
-          <dd class="govuk-summary-list__actions">
-            <a href="/register/managing-officer">
-              Change
-              <span class="govuk-visually-hidden">  Individual managing officer John Smith nationality</span>
-            </a>
-          </dd>
-        </div>
-        <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-            Home address
-          </dt>
-          <dd class="govuk-summary-list__value">
-            <br>4976+PXC
-            <br>Λεωφόρος
-            <br>Παγκυπρίων
-            <br>Strovolos
-            <br>Cyprus
-          </dd>
-          <dd class="govuk-summary-list__actions">
-            <a href="/register/managing-officer">
-              Change
-              <span class="govuk-visually-hidden"> Individual managing officer John Smith home address</span>
-            </a>
-          </dd>
-        </div>
-        <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-            Correspondence address
-          </dt>
-          <dd class="govuk-summary-list__value">
-             Building 6
-          <br>10 Giro's Passage
-          <br>Gibraltar
-          <br>Gibraltar
-          <br>GX10 1BP
-          </dd>
-          </dd>
-          <dd class="govuk-summary-list__actions">
-            <a href="/register/beneficial-owner-other">
-              Change
-              <span class="govuk-visually-hidden"> Individual managing officer John Smith correspondence address</span>
-            </a>
-          </dd>
-        </div>
-
-      <div class="govuk-summary-list__row">
-        <dt class="govuk-summary-list__key">
-          Occupation
-        </dt>
-        <dd class="govuk-summary-list__value">
-          <p>Self-employed</p>
-        </dd>
-        <dd class="govuk-summary-list__actions">
-          <a href="/register/managing-officer">
-            Change
-            <span class="govuk-visually-hidden"> Individual managing officer John Smith occupation</span>
-          </a>
-        </dd>
-      </div>
-      <div class="govuk-summary-list__row">
-        <dt class="govuk-summary-list__key">
-          Role and responsibilities
-        </dt>
-        <dd class="govuk-summary-list__value">
-         <p> They oversee the accounts and manage the staff for the building.</p>
-          {# <p>Strategic management of the company and the issuing of necessary directives</p>
-        </dd> #}
-        <dd class="govuk-summary-list__actions">
-          <a href="/register/managing-officer">
-            Change
-            <span class="govuk-visually-hidden"> Individual managing officer John Smith role and responsibilities</span>
-          </a>
-        </dd>
-      </div>
-      <div class="govuk-summary-list__row">
-        <dt class="govuk-summary-list__key">
-          Are they still a managing officer?
-        </dt>
-        <dd class="govuk-summary-list__value">
-          <p>Yes</p>
-        </dd>
-        <dd class="govuk-summary-list__actions">
-          <a href="/register/managing-officer">
-            Change
-            <span class="govuk-visually-hidden"> Individual managing officer John Smith occupation</span>
-          </a>
-        </dd>
-      </div>
-      </dl> -->
+{{ govukSummaryList({
+  classes: 'govuk-!-margin-bottom-9',
+  rows: [
+    {
+      key: {
+        text: "First name"
+      },
+      value: {
+        text: "Rebecca"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Stephen's first name"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Last name"
+      },
+      value: {
+        text: "Cann"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Stephen's last name"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Date of birth"
+      },
+      value: {
+        text: "01 January 2000"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Stephen's date of birth"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Role within the trust"
+      },
+      value: {
+        text: "Grantor"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Stephen's role within the trust"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Nationality"
+      },
+      value: {
+        text: "American"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Stephen's nationality"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Home address"
+      },
+      value: {
+        html: "Flat 1<br>High Street<br>London<br>W1C 7JH"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Stephen's home address"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Correspondence address"
+      },
+      value: {
+        text: "The correspondence address is the same as the home address"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Stephen's correspondence address"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Are they still involved in the trust?"
+      },
+      value: {
+        text: "Yes"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "whether Stephen is still involved in the trust"
+          }
+        ]
+      }
+    }
+  ]
+}) }}
 
 
+<!-- ********** SECOND INDIVIDUAL ********** -->
+
+<h3 class="govuk-heading-m govuk-!-margin-top-7">
+  Individual for Islands Trust
+</h3>
+
+{{ govukSummaryList({
+  classes: 'govuk-!-margin-bottom-9',
+  rows: [
+    {
+      key: {
+        text: "First name"
+      },
+      value: {
+        text: "Rob"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Susannah's first name"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Last name"
+      },
+      value: {
+        text: "Wilson"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Susannah's last name"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Date of birth"
+      },
+      value: {
+        text: "01 January 2000"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Susannah's date of birth"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Role within the trust"
+      },
+      value: {
+        text: "Beneficiary"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Susannah's role within the trust"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Nationality"
+      },
+      value: {
+        text: "British"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Susannah's nationality"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Home address"
+      },
+      value: {
+        html: "32<br>Molenbeek-Saint-Jean<br>Brussels<br>Belgium"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Susannah's home address"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Correspondence address"
+      },
+      value: {
+        text: "The correspondence address is the same as the home address"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Susannah's correspondence address"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Are they still involved in the trust?"
+      },
+      value: {
+        text: "No"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "whether Susannah is still involved in the trust"
+          }
+        ]
+      }
+    }
+  ]
+}) }}
 
 
+<!-- ********** LEGAL ENTITY ********** -->
 
-<!-- ********** CORPORATE MANAGING OFFICER  ********** -->
+<h3 class="govuk-heading-m govuk-!-margin-top-7">
+  Legal Entity for Islands Trust
+</h3>
+
+{{ govukSummaryList({
+  classes: 'govuk-!-margin-bottom-9',
+  rows: [
+    {
+      key: {
+        text: "Name"
+      },
+      value: {
+        text: "ACME Ltd"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "legal entity name"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Role within the trust"
+      },
+      value: {
+        text: "Trustee"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "legal entity role within the trust"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Principal or registered office address"
+      },
+      value: {
+        html: "Suite 8
+            <br>St Luke’s Court
+            <br>28 Devon Street
+            <br>London  
+            <br>United Kingdom
+            <br>W1B 6PD"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "principal or registered office address"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Correspondence address"
+      },
+      value: {
+        text: "The correspondence address is the same as the entity's principal or registered office address"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "legal entity correspondence address"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Legal form"
+      },
+      value: {
+        text: "Corporation"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "legal form"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Governing Law"
+      },
+      value: {
+        text: "American Law"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "governing law"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Overseas public register"
+      },
+      value: {
+        text: "No"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "overseas public register"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Is it still involved in the trust?"
+      },
+      value: {
+        text: "Yes"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "whether the legal entity is still involved in the trust"
+          }
+        ]
+      }
+    }
+  ]
+}) }}
+
+<!-- ********** LEGAL ENTITY - SALCOMBE LTD ********** -->
+
+<h3 class="govuk-heading-m govuk-!-margin-top-7">
+  Legal Entity for Islands Trust
+</h3>
+
+{{ govukSummaryList({
+  classes: 'govuk-!-margin-bottom-9',
+  rows: [
+    {
+      key: {
+        text: "Name"
+      },
+      value: {
+        text: "Salcombe Ltd"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Salcombe Ltd name"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Role within the trust"
+      },
+      value: {
+        text: "Settlor"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Salcombe Ltd role within the trust"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Principal or registered office address"
+      },
+      value: {
+        html: "100 Anchor Road<br>Bristol<br>United Kingdom<br>BS3 3LF"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Salcombe Ltd principal or registered office address"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Correspondence address"
+      },
+      value: {
+        text: "The correspondence address is the same as the entity's principal or registered office address"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Salcombe Ltd correspondence address"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Legal form"
+      },
+      value: {
+        text: "Limited company"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Salcombe Ltd legal form"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "British Law"
+      },
+      value: {
+        text: "British law"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Salcombe Ltd governing law"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Overseas public register"
+      },
+      value: {
+        text: "No"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "Salcombe Ltd overseas public register"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Is it still involved in the trust?"
+      },
+      value: {
+        text: "Yes"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "whether Salcombe Ltd is still involved in the trust"
+          }
+        ]
+      }
+    }
+  ]
+}) }}
+
+<!-- ********** END OF TRUSTS ********** -->
+
+    </div>
+  </div>
 
 
-
-     <!-- <h2 class="govuk-heading-l">Managing officers you have added</h2>
-
-
-      <h3 class="govuk-heading-m">Corporate managing officer</h3>
-      <dl class="govuk-summary-list govuk-!-margin-bottom-9">
-        <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-            Name
-          </dt>
-          <dd class="govuk-summary-list__value">
-            <p>Helios Limited</p>
-          </dd>
-          <dd class="govuk-summary-list__actions">
-            <a href="/register/managing-officer">
-              Change
-              <span class="govuk-visually-hidden">  Corporate managing officer Acme Limited name</span>
-            </a>
-          </dd>
-        </div>
-
-        <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-            Principal or registered office address
-          </dt>
-          <dd class="govuk-summary-list__value">
-            4976+PXC
-            <br>Helios Court
-            <br>Strovolos
-            <br>Cyprus
-            <br>3092
-          </dd>
-          <dd class="govuk-summary-list__actions">
-            <a href="/register/beneficial-owner-other">
-              Change
-              <span class="govuk-visually-hidden"> Corporate managing officer Acme Limited principal or registered office address</span>
-            </a>
-          </dd>
-        </div>
-        <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-            Correspondence address
-          </dt>
-          <dd class="govuk-summary-list__value">
-            The correspondence address is the same as the principal or registered office address
-          </dd>
-          <dd class="govuk-summary-list__actions">
-            <a href="/register/beneficial-owner-other">
-              Change
-              <span class="govuk-visually-hidden"> Corporate managing officer Acme Limited correspondence address</span>
-            </a>
-          </dd>
-        </div>
-        <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-          Legal form
-          </dt>
-          <dd class="govuk-summary-list__value">
-            <p>Limited company</p>
-          </dd>
-          <dd class="govuk-summary-list__actions">
-            <a href="/register/beneficial-owner-other">
-              Change
-              <span class="govuk-visually-hidden"> Corporate managing officer Acme Limited  Legal form</span>
-            </a>
-          </dd>
-        </div>
-        <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-            Governing law
-          </dt>
-          <dd class="govuk-summary-list__value">
-            <p>Cyprus</p>
-          </dd>
-          <dd class="govuk-summary-list__actions">
-            <a href="/register/beneficial-owner-other">
-              Change
-              <span class="govuk-visually-hidden"> Corporate managing officer Acme Limited governing law</span>
-            </a>
-          </dd>
-        </div>
-        <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-            Is it on a public register in the country it was formed in?
-          </dt>
-          <dd class="govuk-summary-list__value">
-            <p>No</p>
-          </dd>
-          <dd class="govuk-summary-list__actions">
-            <a href="/register/beneficial-owner-other">
-              Change
-              <span class="govuk-visually-hidden"> Corporate managing officer Acme Limited public register</span>
-            </a>
-          </dd>
-        </div>
-        <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-            Role and responsibilities
-          </dt>
-          <dd class="govuk-summary-list__value">
-           <p>Directs and controls the company's operations and to give strategic guidance and direction to the board.</p>
-            {# <p>Strategic management of the company and the issuing of necessary directives</p> #}
-          </dd>
-                  <dd class="govuk-summary-list__actions">
-          <a href="/register/managing-officer">
-            Change
-            <span class="govuk-visually-hidden"> Individual managing officer John Smith occupation</span>
-          </a>
-        </dd>
-        </div>
-                      <div class="govuk-summary-list__row">
-        <dt class="govuk-summary-list__key">
-          Is it still a managing officer?
-        </dt>
-        <dd class="govuk-summary-list__value">
-          <p>Yes</p>
-        </dd>
-        <dd class="govuk-summary-list__actions">
-          <a href="/register/managing-officer">
-            Change
-            <span class="govuk-visually-hidden"> Individual managing officer John Smith occupation</span>
-          </a>
-        </dd>
-      </div>
-
-        <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-          Contact full name
-          </dt>
-          <dd class="govuk-summary-list__value">
-            <p>Joe Bloggs</p>
-          </dd>
-          <dd class="govuk-summary-list__actions">
-            <a href="/register/beneficial-owner-other">
-              Change
-              <span class="govuk-visually-hidden"> Corporate managing officer Acme Limited Contact full name</span>
-            </a>
-          </dd>
-        </div>
-
-        <div class="govuk-summary-list__row">
-          <dt class="govuk-summary-list__key">
-          Contact email address
-          </dt>
-          <dd class="govuk-summary-list__value">
-            <p>joebloggs@email.com</p>
-          </dd>
-          <dd class="govuk-summary-list__actions">
-            <a href="/register/beneficial-owner-other">
-              Change
-              <span class="govuk-visually-hidden"> Corporate managing officer Acme Limited Contact email address</span>
-            </a>
-          </dd>
-        </div>
-
-      </dl> -->
 
 
       <!-- ********** TRUSTS  ********** -->
@@ -1483,6 +1666,7 @@
           </dd>
         </div>
       </dl>
+      
 
       <h3 class="govuk-heading-m">Former beneficial owner for Islands Trust</h3>
       <dl class="govuk-summary-list govuk-!-margin-bottom-9">
@@ -1884,6 +2068,156 @@
           </dd>
         </div>
 
+{{ govukSummaryList({
+  rows: [
+    {
+      key: {
+        text: "Name"
+      },
+      value: {
+        text: data['corp-name'] or "Salcombe limited"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "name"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Role within the trust"
+      },
+      value: {
+        text: data['trust-entity-role'] or "Settlor"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "role within the trust"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Principal or registered office address"
+      },
+      value: {
+        html: [
+          data['principal-address-property-name-number'] or "Crane House",
+          data['principal-address-line-1'] or "Ivor Street",
+          data['principal-address-line-2'],
+          data['principal-address-city-town'] or "New York",
+          data['principal-address-state'],
+          data['country'] or "America",
+          data['principal-address-postcode']
+        ] | reject("undefined") | reject("none") | join("<br>")
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "principal or registered office address"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Correspondence address"
+      },
+      value: {
+        text: data['same-address'] == "yes" and "Same as principal or registered office address" or "Different correspondence address"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "correspondence address"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Legal form"
+      },
+      value: {
+        text: data['beneficiary-ole-legal-form'] or "Limited company"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "legal form"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Governing law"
+      },
+      value: {
+        text: data['beneficiary-ole-governing-law'] or "American law"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "governing law"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "On a public register in the country it was formed in"
+      },
+      value: {
+        text: data['beneficiary-ole-public-register'] or "No"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "public register details"
+          }
+        ]
+      }
+    },
+    {
+      key: {
+        text: "Still involved in the trust"
+      },
+      value: {
+        text: data['bo-ceased'] or "Yes"
+      },
+      actions: {
+        items: [
+          {
+            href: "#",
+            text: "Change",
+            visuallyHiddenText: "involvement in the trust"
+          }
+        ]
+      }
+    }
+  ]
+}) }}
+
+
         <div class="govuk-summary-list__row">
           <dt class="govuk-summary-list__key">
             Registration number
@@ -1901,104 +2235,144 @@
           </dd>
         </div>    
       </dl> #}
- <h2 class="govuk-heading-m">Trust details</h2>
 
-    {{ govukSummaryList({
-      rows: [
-        {
-          key: {
-            text: "Name of the trust"
-          },
-          value: {
-            text: data['trust-name'] or "Islands Trust"
-          },
-          actions: {
-            items: [
-              {
-                href: "42-review-the-trust",
-                text: "Change",
-                visuallyHiddenText: "name of the trust"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Date the trust was created"
-          },
-          value: {
-            text: "10 July 2020"
-          },
-          actions: {
-            items: [
-              {
-                href: "42-review-the-trust",
-                text: "Change",
-                visuallyHiddenText: "date the trust was created"
-              }
-            ]
-          }
-        }
-      ]
-    }) }}
 
-    <h2 class="govuk-heading-m">Trustees</h2>
+ 
 
-    {{ govukSummaryList({
-      rows: [
-        {
-          key: {
-            text: "Beneficial owners who are trustees"
-          },
-          value: {
-            text: "Acme Limited"
-          },
-          actions: {
-            items: [
-              {
-                href: "42-review-the-trust",
-                text: "Change",
-                visuallyHiddenText: "beneficial owners who are trustees"
-              }
-            ]
-          }
-        }
-      ]
-    }) }}
 
-    <h2 class="govuk-heading-m">Required information</h2>
+     <h3 class="govuk-heading-m">Has the overseas entity identified all beneficiaries associated with this trust?</h3>
+   {{ govukSummaryList({
+     classes: 'govuk-!-margin-bottom-9',
+     rows: [
+     {
+       key: {
+         text: " Statement"
+       },
+       value: {
+         text: "The entity has reasonable cause to believe that at least one person became or ceased to be a beneficiary under the trust at a time during the update period when the trustee was a registrable beneficial owner of the overseas entity."
+       },
+       actions: {
+         items: [
+           {
+             href: "#",
+             text: "Change",
+             visuallyHiddenText: "Has the overseas entity identified any registrable beneficial owners?"
+           }
+         ]
+       }
+     }
+     ]
+   }) }}
 
-    {{ govukSummaryList({
-      rows: [
-        {
-          key: {
-            text: "Does the entity have all the required information about the trust?"
-          },
-          value: {
-            text: "Yes"
-          },
-          actions: {
-            items: [
-              {
-                href: "42-review-the-trust",
-                text: "Change",
-                visuallyHiddenText: "required information about the trust"
-              }
-            ]
-          }
-        }
-      ]
-    }) }}
+     
+         
 
-    {{ govukInsetText({
-      html: '
-        <h2 class="govuk-heading-m">What information we will show on the public register</h2>
-        <p>We will not show any of the information you provide about the trust on the public Register of Overseas Entities. However, we may share it with HMRC.</p>
-      '
-    }) }}
+      <h3 class="govuk-heading-m">Beneficial owners of legal entity settlor or grantors</h3>
+      <dl class="govuk-summary-list govuk-!-margin-bottom-9">
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            Relevant Legal Entity
+          </dt>
+          <dd class="govuk-summary-list__value">
+            <p>Salcombe Ltd</p>
+          </dd>
+          <dd class="govuk-summary-list__actions">
+            <a href="/register/beneficial-owner-other">
+              Change
+              <span class="govuk-visually-hidden"> Corporate beneficial owner Sugar Holdings name</span>
+            </a>
+          </dd>
+        </div>
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            Name
+          </dt>
+          <dd class="govuk-summary-list__value">
+            <p>Sarah Phillips</p>
+          </dd>
+          <dd class="govuk-summary-list__actions">
+            <a href="/register/beneficial-owner-other">
+              Change
+              <span class="govuk-visually-hidden"> Corporate beneficial owner Sugar Holdings name</span>
+            </a>
+          </dd>
+        </div>
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+           Home address
+          </dt>
+          <dd class="govuk-summary-list__value">
+          Ivy Cottage
+            <br>Shepton Mallet
+            <br>SH3 3LK
+
+          </dd>
+          <dd class="govuk-summary-list__actions">
+            <a href="/register/beneficial-owner-other">
+              Change
+              <span class="govuk-visually-hidden"> Corporate beneficial owner Sugar Holdings principal or registered office address</span>
+            </a>
+          </dd>
+        </div>
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            Correspondence address
+          </dt>
+          <dd class="govuk-summary-list__value">
+            The correspondence address is the same as the principal or registered office address
+          </dd>
+          <dd class="govuk-summary-list__actions">
+            <a href="/register/beneficial-owner-other">
+              Change
+              <span class="govuk-visually-hidden">Corporate beneficial owner Sugar Holdings correspondence address</span>
+            </a>
+          </dd>
+        </div>
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+         Date of Birth
+          </dt>
+          <dd class="govuk-summary-list__value">
+            <p>12th December 1991</p>
+          </dd>
+          <dd class="govuk-summary-list__actions">
+            <a href="/register/beneficial-owner-other">
+              Change
+              <span class="govuk-visually-hidden">Corporate beneficial owner Sugar Holdings   Legal form</span>
+            </a>
+          </dd>
+        </div>
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            Nationality
+          </dt>
+          <dd class="govuk-summary-list__value">
+            <p>British</p>
+          </dd>
+          <dd class="govuk-summary-list__actions">
+            <a href="/register/beneficial-owner-other">
+              Change
+              <span class="govuk-visually-hidden"> Corporate beneficial owner Sugar Holdings governing law</span>
+            </a>
+          </dd>
+        </div>
+   
+
+  
+
+     
+        </dl> 
+
+
+  
       <!-- ********** STATEMENTS  ********** -->
 
  <h2 class="govuk-heading-l">Statement details</h2>
+
+
+
+
+
 
  <h3 class="govuk-heading-m">Has the overseas entity identified any registrable beneficial owners?</h3>
    {{ govukSummaryList({
@@ -2055,969 +2429,8 @@
       <form method="post">
 
 
-        {{ govukSummaryList({
-      rows: [
-        {
-          key: {
-            text: "Name of the legal entity"
-          },
-          value: {
-            text: data['corp-name'] or "Salcombe limited"
-          },
-          actions: {
-            items: [
-              {
-                href: "43-tell-us-about-the-legal-entity",
-                text: "Change",
-                visuallyHiddenText: "name of the legal entity"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Role within the trust"
-          },
-          value: {
-            text: data['trust-entity-role'] or "Settlor"
-          },
-          actions: {
-            items: [
-              {
-                href: "43-tell-us-about-the-legal-entity",
-                text: "Change",
-                visuallyHiddenText: "role within the trust"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Date it became an interested person"
-          },
-          value: {
-            text: data['entity-interested-date-day'] + " " + data['entity-interested-date-month'] + " " + data['entity-interested-date-year'] if data['entity-interested-date-day'] else "Not applicable"
-          },
-          actions: {
-            items: [
-              {
-                href: "43-tell-us-about-the-legal-entity",
-                text: "Change",
-                visuallyHiddenText: "date it became an interested person"
-              }
-            ]
-          }
-        }
-      ]
-    }) }}
+        
 
-    {# Principal or registered office address #}
-
-    <h2 class="govuk-heading-m">Principal or registered office address</h2>
-
-    {{ govukSummaryList({
-      rows: [
-        {
-          key: {
-            text: "Property name or number"
-          },
-          value: {
-            text: data['principal-address-property-name-number'] or "Crane House"
-          },
-          actions: {
-            items: [
-              {
-                href: "43-tell-us-about-the-legal-entity",
-                text: "Change",
-                visuallyHiddenText: "property name or number"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Address line 1"
-          },
-          value: {
-            text: data['principal-address-line-1'] or "Ivor Street"
-          },
-          actions: {
-            items: [
-              {
-                href: "43-tell-us-about-the-legal-entity",
-                text: "Change",
-                visuallyHiddenText: "principal address line 1"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Address line 2"
-          },
-          value: {
-            text: data['principal-address-line-2'] or "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "43-tell-us-about-the-legal-entity",
-                text: "Change",
-                visuallyHiddenText: "principal address line 2"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "City or town"
-          },
-          value: {
-            text: data['principal-address-city-town'] or "New York"
-          },
-          actions: {
-            items: [
-              {
-                href: "43-tell-us-about-the-legal-entity",
-                text: "Change",
-                visuallyHiddenText: "principal address city or town"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "County, state, province or region"
-          },
-          value: {
-            text: data['principal-address-state'] or "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "43-tell-us-about-the-legal-entity",
-                text: "Change",
-                visuallyHiddenText: "principal address region"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Country"
-          },
-          value: {
-            text: data['country'] or "America"
-          },
-          actions: {
-            items: [
-              {
-                href: "43-tell-us-about-the-legal-entity",
-                text: "Change",
-                visuallyHiddenText: "principal address country"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Postcode or ZIP code"
-          },
-          value: {
-            text: data['principal-address-postcode'] or "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "43-tell-us-about-the-legal-entity",
-                text: "Change",
-                visuallyHiddenText: "principal address postcode"
-              }
-            ]
-          }
-        }
-      ]
-    }) }}
-
-    {# Correspondence address #}
-
-    <h2 class="govuk-heading-m">Correspondence address</h2>
-
-    {{ govukSummaryList({
-      rows: [
-        {
-          key: {
-            text: "Is the correspondence address the same as the principal or registered office address?"
-          },
-          value: {
-            text: data['same-address'] or "Yes"
-          },
-          actions: {
-            items: [
-              {
-                href: "43-tell-us-about-the-legal-entity",
-                text: "Change",
-                visuallyHiddenText: "whether the correspondence address is the same"
-              }
-            ]
-          }
-        }
-      ]
-    }) }}
-
-    {% if data['same-address'] == "no" %}
-
-      {{ govukSummaryList({
-        rows: [
-          {
-            key: {
-              text: "Property name or number"
-            },
-            value: {
-              text: data['service-address-property-name-number'] or "Not provided"
-            },
-            actions: {
-              items: [
-                {
-                  href: "43-tell-us-about-the-legal-entity",
-                  text: "Change",
-                  visuallyHiddenText: "correspondence address property name or number"
-                }
-              ]
-            }
-          },
-          {
-            key: {
-              text: "Address line 1"
-            },
-            value: {
-              text: data['service-address-line-1'] or "Not provided"
-            },
-            actions: {
-              items: [
-                {
-                  href: "43-tell-us-about-the-legal-entity",
-                  text: "Change",
-                  visuallyHiddenText: "correspondence address line 1"
-                }
-              ]
-            }
-          },
-          {
-            key: {
-              text: "Address line 2"
-            },
-            value: {
-              text: data['service-address-line-2'] or "Not provided"
-            },
-            actions: {
-              items: [
-                {
-                  href: "43-tell-us-about-the-legal-entity",
-                  text: "Change",
-                  visuallyHiddenText: "correspondence address line 2"
-                }
-              ]
-            }
-          },
-          {
-            key: {
-              text: "City or town"
-            },
-            value: {
-              text: data['service-address-city-town'] or "Not provided"
-            },
-            actions: {
-              items: [
-                {
-                  href: "43-tell-us-about-the-legal-entity",
-                  text: "Change",
-                  visuallyHiddenText: "correspondence address city or town"
-                }
-              ]
-            }
-          },
-          {
-            key: {
-              text: "County, state, province or region"
-            },
-            value: {
-              text: data['service-address-state'] or "Not provided"
-            },
-            actions: {
-              items: [
-                {
-                  href: "43-tell-us-about-the-legal-entity",
-                  text: "Change",
-                  visuallyHiddenText: "correspondence address region"
-                }
-              ]
-            }
-          },
-          {
-            key: {
-              text: "Country"
-            },
-            value: {
-              text: data['service-country'] or "Not provided"
-            },
-            actions: {
-              items: [
-                {
-                  href: "43-tell-us-about-the-legal-entity",
-                  text: "Change",
-                  visuallyHiddenText: "correspondence address country"
-                }
-              ]
-            }
-          },
-          {
-            key: {
-              text: "Postcode or ZIP code"
-            },
-            value: {
-              text: data['service-address-postcode'] or "Not provided"
-            },
-            actions: {
-              items: [
-                {
-                  href: "43-tell-us-about-the-legal-entity",
-                  text: "Change",
-                  visuallyHiddenText: "correspondence address postcode"
-                }
-              ]
-            }
-          }
-        ]
-      }) }}
-
-    {% endif %}
-
-    {# Legal information #}
-
-    <h2 class="govuk-heading-m">Legal information</h2>
-
-    {{ govukSummaryList({
-      rows: [
-        {
-          key: {
-            text: "Legal form"
-          },
-          value: {
-            text: data['beneficiary-ole-legal-form'] or "Limited company"
-          },
-          actions: {
-            items: [
-              {
-                href: "43-tell-us-about-the-legal-entity",
-                text: "Change",
-                visuallyHiddenText: "legal form"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Governing law"
-          },
-          value: {
-            text: data['beneficiary-ole-governing-law'] or "American law"
-          },
-          actions: {
-            items: [
-              {
-                href: "43-tell-us-about-the-legal-entity",
-                text: "Change",
-                visuallyHiddenText: "governing law"
-              }
-            ]
-          }
-        }
-      ]
-    }) }}
-
-    {# Public register information #}
-
-    <h2 class="govuk-heading-m">Public register information</h2>
-
-    {{ govukSummaryList({
-      rows: [
-        {
-          key: {
-            text: "Is it already on a public register in the country it was formed in?"
-          },
-          value: {
-            text: data['beneficiary-ole-public-register'] or "No"
-          },
-          actions: {
-            items: [
-              {
-                href: "43-tell-us-about-the-legal-entity",
-                text: "Change",
-                visuallyHiddenText: "whether the entity is on a public register"
-              }
-            ]
-          }
-        }
-      ]
-    }) }}
-
-    {% if data['beneficiary-ole-public-register'] == "yes" %}
-
-      {{ govukSummaryList({
-        rows: [
-          {
-            key: {
-              text: "Name of register"
-            },
-            value: {
-              text: data['ole-public-register-name'] or "Not provided"
-            },
-            actions: {
-              items: [
-                {
-                  href: "43-tell-us-about-the-legal-entity",
-                  text: "Change",
-                  visuallyHiddenText: "name of register"
-                }
-              ]
-            }
-          },
-          {
-            key: {
-              text: "Jurisdiction"
-            },
-            value: {
-              text: data['beneficiary-ole-public-register-jurisdiction'] or "Not provided"
-            },
-            actions: {
-              items: [
-                {
-                  href: "43-tell-us-about-the-legal-entity",
-                  text: "Change",
-                  visuallyHiddenText: "register jurisdiction"
-                }
-              ]
-            }
-          },
-          {
-            key: {
-              text: "Entity's registration number"
-            },
-            value: {
-              text: data['ole-public-register-number'] or "Not provided"
-            },
-            actions: {
-              items: [
-                {
-                  href: "43-tell-us-about-the-legal-entity",
-                  text: "Change",
-                  visuallyHiddenText: "entity registration number"
-                }
-              ]
-            }
-          }
-        ]
-      }) }}
-
-    {% endif %}
-
-    {# Involvement in the trust #}
-
-    <h2 class="govuk-heading-m">Involvement in the trust</h2>
-
-    {{ govukSummaryList({
-      rows: [
-        {
-          key: {
-            text: "Is it still involved in the trust?"
-          },
-          value: {
-            text: data['bo-ceased'] or "Yes"
-          },
-          actions: {
-            items: [
-              {
-                href: "43-tell-us-about-the-legal-entity",
-                text: "Change",
-                visuallyHiddenText: "whether the entity is still involved in the trust"
-              }
-            ]
-          }
-        }
-      ]
-    }) }}
-
-    {% if data['bo-ceased'] == "no" %}
-
-      {{ govukSummaryList({
-        rows: [
-          {
-            key: {
-              text: "Date it ceased to be involved in the trust"
-            },
-            value: {
-              text: data['trustee-ceased-day'] + " " + data['trustee-ceased-month'] + " " + data['trustee-ceased-year'] if data['trustee-ceased-day'] else "Not provided"
-            },
-            actions: {
-              items: [
-                {
-                  href: "43-tell-us-about-the-legal-entity",
-                  text: "Change",
-                  visuallyHiddenText: "date it ceased to be involved in the trust"
-                }
-              ]
-            }
-          }
-        ]
-      }) }}
-
-    {% endif %}
-
-    {{ govukInsetText({
-      html: '
-        <h2 class="govuk-heading-m">What information we will show on the public register</h2>
-        <p>We will not show any of the information you provide about the legal entity on the public Register of Overseas Entities. However, we may share it with HMRC.</p>
-      '
-    }) }}
-
-    <form class="form" action="bo-details" method="post">
-
-
-
-
-    {{ govukSummaryList({
-      rows: [
-        {
-          key: {
-            text: "Full name"
-          },
-          value: {
-            text: "Sarah Phillips"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "name"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Former names"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "former names"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Date of birth"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "date of birth"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Nationality"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "nationality"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Second nationality"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "second nationality"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Third nationality"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "third nationality"
-              }
-            ]
-          }
-        }
-      ]
-    }) }}
-
-    {# Home address #}
-
-    <h2 class="govuk-heading-m">Home address</h2>
-
-    {{ govukSummaryList({
-      rows: [
-        {
-          key: {
-            text: "Property name or number"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "home address property name or number"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Address line 1"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "home address line 1"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Address line 2"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "home address line 2"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "City or town"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "home address city or town"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "County, state, province or region"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "home address region"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Country"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "home address country"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Postcode or ZIP code"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "home address postcode"
-              }
-            ]
-          }
-        }
-      ]
-    }) }}
-
-    {# Correspondence address #}
-
-    <h2 class="govuk-heading-m">Correspondence address</h2>
-
-    {{ govukSummaryList({
-      rows: [
-        {
-          key: {
-            text: "Is the correspondence address the same as their home address?"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "whether the correspondence address is the same as the home address"
-              }
-            ]
-          }
-        }
-      ]
-    }) }}
-
-    {# Correspondence address details can be shown when required #}
-
-    {{ govukSummaryList({
-      rows: [
-        {
-          key: {
-            text: "Property name or number"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "correspondence address property name or number"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Address line 1"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "correspondence address line 1"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Address line 2"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "correspondence address line 2"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "City or town"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "correspondence address city or town"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "County, state, province or region"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "correspondence address region"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Country"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "correspondence address country"
-              }
-            ]
-          }
-        },
-        {
-          key: {
-            text: "Postcode or ZIP code"
-          },
-          value: {
-            text: "Not provided"
-          },
-          actions: {
-            items: [
-              {
-                href: "ben-owner-individual",
-                text: "Change",
-                visuallyHiddenText: "correspondence address postcode"
-              }
-            ]
-          }
-        }
-      ]
-    }) }}
-
-    {# Managing officer status #}
-
-    <h2 class="govuk-heading-m">Managing officer status</h2>
-
-    {% if data['soldLand'] === "some" or data['soldLand'] === "all" %}
-
-      {{ govukSummaryList({
-        rows: [
-          {
-            key: {
-              text: "Did they stop being a managing officer after the overseas entity disposed of property or land?"
-            },
-            value: {
-              text: "Not provided"
-            },
-            actions: {
-              items: [
-                {
-                  href: "ben-owner-individual",
-                  text: "Change",
-                  visuallyHiddenText: "whether they stopped being a managing officer after the disposal"
-                }
-              ]
-            }
-          },
-          {
-            key: {
-              text: "Date they stopped being a managing officer"
-            },
-            value: {
-              text: "Not provided"
-            },
-            actions: {
-              items: [
-                {
-                  href: "ben-owner-individual",
-                  text: "Change",
-                  visuallyHiddenText: "date they stopped being a managing officer"
-                }
-              ]
-            }
-          }
-        ]
-      }) }}
-      
         <div class="govuk-!-margin-top-4"></div>
         {{ govukButton({
           text: "Continue to payment",
