@@ -1,0 +1,75 @@
+{% extends "layout.html" %}
+
+{% block pageTitle %}
+
+Do you want to add another trust?
+ – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+{% block content %}
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+
+
+   
+<form action="/phase-3/ireland-no-land
+" method="post">
+
+<h1 class="govuk-heading-xl govuk-!-margin-bottom-5">Land or property in Northern Ireland</h1>
+
+
+
+<h2 class="govuk-heading-m">Folio numbers added so far</h2>
+
+<p class="govuk-body govuk-! govuk-!-margin-bottom-3">
+  No folio numbers have been added for land or property owned by the overseas entity in Northern Ireland.
+</p>
+
+
+
+
+<div class="govuk-inset-text">
+
+  <div class="govuk-form-group">
+
+    <h2 class="govuk-heading-m">Add folio numbers for land or property in Northern Ireland</h2>
+
+    <div id="event-name-hint" class="govuk-hint">
+      Enter and add one folio number at a time
+    </div>
+
+    
+
+    <input class="govuk-input govuk-!-width-one-quarter"
+      id="event-name"
+      name="eventName"
+      type="text"
+      aria-describedby="event-name-hint">
+  </div>
+
+  {{ govukButton({
+  text: "Add title number",
+  classes: "govuk-button--secondary",
+  href: "/phase-3/update-v3/ireland-folio-numbers"
+}) }}
+</div>
+
+    {{ govukButton({
+  text: "Save and continue",
+  href: "/phase-3/update-v3/add-title-numbers-1"
+}) }}
+
+      </form>
+
+
+
+
+    </div>
+  </div>
+
+{% endblock %}

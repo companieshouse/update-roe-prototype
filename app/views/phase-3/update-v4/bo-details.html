@@ -1,0 +1,75 @@
+
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Individuals or entities relevant to the trust – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <span class="govuk-caption-l">Salcombe Ltd</span>
+
+    <h1 class="govuk-heading-xl">
+      Beneficial owners of the legal entity    </h1>
+
+    <p class="govuk-body">You need to provide details for the registrable beneficial owners (or the equivalent) of settlors or grantors that are legal entities. </p>
+    
+
+
+    <h2 class="govuk-heading-m">  Beneficial owners added for Salcombe Ltd</h2>
+    <form class="form" action="beneficial-owner-details-option-check" method="post">
+
+    
+<p class="govuk-body">There are currently no beneficial owners registered for this legal entity</p>
+
+
+<br>
+<br>
+
+     
+{{ govukRadios({
+  idPrefix: "trustTypes",
+  name: "trustTypes",
+  fieldset: {
+    legend: {
+      text: "What do you want to do next?",
+      isPageHeading: false,
+      classes: "govuk-fieldset__legend--m"
+    }
+  },
+  items: [
+    {
+      value: "individual-trusts",
+      text: "Add an individual"
+    },
+    {
+      value: "ole-trusts",
+      text: "Add a legal entity"
+    },
+    {
+      divider: "or"
+    },
+    {
+      value: "confirmed",
+      text: "I confirm that I have added all beneficial owners (or the equivalent) associated with Salcombe Ltd"
+    }
+  ]
+}) }}
+
+      {{ govukButton({
+        text: "Save and continue"
+      }) }}
+
+    </form>
+
+  </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,88 @@
+
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Individuals or entities relevant to the trust – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <span class="govuk-caption-l">Salcombe Ltd</span>
+
+    <h1 class="govuk-heading-xl">
+      Beneficial owners of the legal entity    </h1>
+
+    <p class="govuk-body">You need to provide details for the registrable beneficial owners (or the equivalent) of settlors or grantors that are legal entities. </p>
+    
+
+
+    <h2 class="govuk-heading-m">  Beneficial owners added for Salcombe Ltd</h2>
+    <form class="form" action="beneficial-owner-details-option-check" method="post">
+
+    
+
+<dl class="govuk-summary-list">
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+     Individual
+    </dt>
+    <dd class="govuk-summary-list__value">
+      Sarah Phillips
+    </dd>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="#">Change<span class="govuk-visually-hidden"> name</span></a>
+    </dd>
+  </div>
+
+
+</dl>
+
+
+
+     
+{{ govukRadios({
+  idPrefix: "trustTypes",
+  name: "trustTypes",
+  fieldset: {
+    legend: {
+      text: "What do you want to do next?",
+      isPageHeading: false,
+      classes: "govuk-fieldset__legend--m"
+    }
+  },
+  items: [
+    {
+      value: "individual-trusts",
+      text: "Add another individual"
+    },
+    {
+      value: "ole-trusts",
+      text: "Add another legal entity"
+    },
+    {
+      divider: "or"
+    },
+    {
+      value: "confirmed",
+      text: "I confirm that I have added all beneficial owners (or the equivalent) associated with Salcombe Ltd"
+    }
+  ]
+}) }}
+
+      {{ govukButton({
+        text: "Save and continue"
+      }) }}
+
+    </form>
+
+  </div>
+</div>
+
+{% endblock %}

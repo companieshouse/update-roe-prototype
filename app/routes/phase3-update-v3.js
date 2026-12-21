@@ -17,14 +17,14 @@ router.post('/index', function(request, response) {
   }
 })
 
-router.post('/phase-3/update-v3/04-do-any-beneficial-owners-or-managing-officers-have-their-personal-information-protected-at-companies-house', function(req, res) {
+router.post('/phase-3/update-v4/04-do-any-beneficial-owners-or-managing-officers-have-their-personal-information-protected-at-companies-house', function(req, res) {
 
   var secureRegister = req.session.data['secure-register']
 
   if (secureRegister === 'yes') {
-    res.redirect('/phase-3/update-v3/05-youll-need-to-file-an-update-statement-using-the-paper-form')
+    res.redirect('/phase-3/update-v4/05-youll-need-to-file-an-update-statement-using-the-paper-form')
   } else {
-    res.redirect('/phase-3/update-v3/08-before-you-start')
+    res.redirect('/phase-3/update-v4/08-before-you-start')
   }
 
 })
@@ -34,14 +34,14 @@ router.post('/phase-3/update-v3/04-do-any-beneficial-owners-or-managing-officers
 
 
 // Clear all data in session
-router.post('/phase-3/update-v3/04-do-any-beneficial-owners-or-managing-officers-have-their-personal-information-protected-at-companies-house', function(req, res) {
+router.post('/phase-3/update-v4/04-do-any-beneficial-owners-or-managing-officers-have-their-personal-information-protected-at-companies-house', function(req, res) {
 
   var secureRegister = req.session.data['secure-register']
 
   if (secureRegister === 'yes') {
-    res.redirect('/phase-3/update-v3/05-youll-need-to-file-an-update-statement-using-the-paper-form')
+    res.redirect('/phase-3/update-v4/05-youll-need-to-file-an-update-statement-using-the-paper-form')
   } else {
-    res.redirect('/phase-3/update-v3/08-before-you-start')
+    res.redirect('/phase-3/update-v4/08-before-you-start')
   }
 
 })
@@ -50,24 +50,24 @@ router.post('/phase-3/update-v3/04-do-any-beneficial-owners-or-managing-officers
 
 
 
-router.post('/phase-3/update-v3/19-who-is-completing-this-update-1', function(req, res) {
+router.post('/phase-3/update-v4/19-who-is-completing-this-update-1', function(req, res) {
 
   var whoIsFiling = req.session.data['who-is-filing']
 
   if (whoIsFiling === 'agent') {
-    res.redirect('/phase-3/update-v3/20-complete-this-statement-to-confirm-that-verification-checks-have-been-completed')
+    res.redirect('/phase-3/update-v4/20-complete-this-statement-to-confirm-that-verification-checks-have-been-completed')
   } else {
-    res.redirect('/phase-3/update-v3/21-tell-us-about-the-uk-regulated-agent-that-carried-out-verification-checks')
+    res.redirect('/phase-3/update-v4/21-tell-us-about-the-uk-regulated-agent-that-carried-out-verification-checks')
   }
 
 })
 
-router.post('/phase-3/update-v3/do-you-own-any-land', function(req, res) {
+router.post('/phase-3/update-v4/do-you-own-any-land', function(req, res) {
 
   var ownsUkLandOrProperty = req.session.data['ownsUkLandOrProperty']
 
   if (ownsUkLandOrProperty === 'yes') {
-    res.redirect('/phase-3/update-v3/19-who-is-completing-this-update-1')
+    res.redirect('/phase-3/update-v4/19-who-is-completing-this-update-1')
   } else {
     res.redirect('')
   }
@@ -75,14 +75,14 @@ router.post('/phase-3/update-v3/do-you-own-any-land', function(req, res) {
 })
 
 
-router.post('/phase-3/update-v3/do-you-own-any-land-2', function(req, res) {
+router.post('/phase-3/update-v4/do-you-own-any-land-2', function(req, res) {
 
   var makeChanges = req.session.data['make-changes']
 
   if (makeChanges === 'yes') {
-    res.redirect('/phase-3/update-v3/location-of-land-2')
+    res.redirect('/phase-3/update-v4/location-of-land-2')
   } else {
-    res.redirect('/phase-3/update-v3/36-check-your-answers-before-submitting')
+    res.redirect('/phase-3/update-v4/36-check-your-answers-before-submitting')
   }
 
 })
@@ -90,38 +90,38 @@ router.post('/phase-3/update-v3/do-you-own-any-land-2', function(req, res) {
 
 
 
-router.post('/phase-3/update-v3/19-who-is-completing-this-update-1', function(req, res) {
+router.post('/phase-3/update-v4/19-who-is-completing-this-update-1', function(req, res) {
 
   var whoIsFiling = req.session.data['who-is-filing']
 
   if (whoIsFiling === 'agent') {
-    res.redirect('/phase-3/update-v3/20-complete-this-statement-to-confirm-that-verification-checks-have-been-completed')
+    res.redirect('/phase-3/update-v4/20-complete-this-statement-to-confirm-that-verification-checks-have-been-completed')
   } else {
-    res.redirect('/phase-3/update-v3/21-tell-us-about-the-uk-regulated-agent-that-carried-out-verification-checks')
+    res.redirect('/phase-3/update-v4/21-tell-us-about-the-uk-regulated-agent-that-carried-out-verification-checks')
   }
 
 })
 
-router.post('/phase-3/update-v3/do-you-own-any-land', function(req, res) {
+router.post('/phase-3/update-v4/do-you-own-any-land', function(req, res) {
 
   var makeChanges = req.session.data['make-changes']
 
   if (makeChanges === 'yes') {
-    res.redirect('/phase-3/update-v3/location-of-land')
+    res.redirect('/phase-3/update-v4/location-of-land')
   } else {
-    res.redirect('/phase-3/update-v3/36-check-your-answers-before-submitting')
+    res.redirect('/phase-3/update-v4/36-check-your-answers-before-submitting')
   }
 
 })
 
-router.post('/phase-3/update-v3/do-you-own-any-land-2', function(req, res) {
+router.post('/phase-3/update-v4/do-you-own-any-land-2', function(req, res) {
 
   var makeChanges = req.session.data['make-changes']
 
   if (makeChanges === 'yes') {
-    res.redirect('/phase-3/update-v3/location-of-land-2')
+    res.redirect('/phase-3/update-v4/location-of-land-2')
   } else {
-    res.redirect('/phase-3/update-v3/36-check-your-answers-before-submitting')
+    res.redirect('/phase-3/update-v4/36-check-your-answers-before-submitting')
   }
 
 })
@@ -230,7 +230,7 @@ if (trustInvolved === "yes"){
 
 
 
-router.post('/phase-3/update-v3/14-do-you-need-to-make-any-changes-to-this-overseas-entity', function(request, response) {
+router.post('/phase-3/update-v4/14-do-you-need-to-make-any-changes-to-this-overseas-entity', function(request, response) {
 
   console.log("PAGE 14 HIT")
   console.log("Value:", request.session.data['make-changes'])
@@ -238,9 +238,9 @@ router.post('/phase-3/update-v3/14-do-you-need-to-make-any-changes-to-this-overs
   var makeChanges = request.session.data['make-changes']
 
   if (makeChanges == "yes"){
-      response.redirect("/phase-3/update-v3/19-who-is-completing-this-update-1")
+      response.redirect("/phase-3/update-v4/19-who-is-completing-this-update-1")
   } else {
-      response.redirect("/phase-3/update-v3/15-has-the-overseas-entity-identified-any-registrable-beneficial-owners")
+      response.redirect("/phase-3/update-v4/15-has-the-overseas-entity-identified-any-registrable-beneficial-owners")
   }
 })
 
@@ -327,7 +327,7 @@ router.get( '/44-tell-us-about-the-former-beneficial-owner', function ( req, res
 
 // Trust beneficial owner legal entity 
 
-router.post('/phase-3/update-v3/beneficial-owner-details-option-check', function(request, response) {
+router.post('/phase-3/update-v4/beneficial-owner-details-option-check', function(request, response) {
 
 
   var trustTypes = request.session.data['trustTypes']
@@ -344,7 +344,7 @@ router.post('/phase-3/update-v3/beneficial-owner-details-option-check', function
 // Adding an individual beneificial owner or legal entity beneficial owner to the trust 
 
 
-router.post('/phase-3/update-v3/ben-owner-individual', function(request, response) {
+router.post('/phase-3/update-v4/ben-owner-individual', function(request, response) {
 
   response.redirect("bo-detail-2");
 
@@ -354,7 +354,7 @@ router.post('/phase-3/update-v3/ben-owner-individual', function(request, respons
 
 
 
-router.post('/phase-3/update-v3/ben-owners-info', function(request, response) {
+router.post('/phase-3/update-v4/ben-owners-info', function(request, response) {
 
   response.redirect("beneficial-owner-details-option-check");
 
@@ -370,11 +370,11 @@ router.post('/XX-which-type-of-beneficiary-do-you-need-to-add', function(request
 
   var preRegBeneficiary = request.session.data['pre-reg-beneficiary']
   if (preRegBeneficiary == "Individual"){
-      response.redirect("/phase-3/update-v3/relevant-period/42b-tell-us-about-the-individual-beneficiary")
+      response.redirect("/phase-3/update-v4/relevant-period/42b-tell-us-about-the-individual-beneficiary")
   } if (preRegBeneficiary == "Legal entity"){
-    response.redirect("/phase-3/update-v3/relevant-period/43b-tell-us-about-the-legal-entity-beneficiary")
+    response.redirect("/phase-3/update-v4/relevant-period/43b-tell-us-about-the-legal-entity-beneficiary")
   } else {
-  response.redirect("/phase-3/update-v3/relevant-period/which-type-of-trustee-do-you-need-to-add")
+  response.redirect("/phase-3/update-v4/relevant-period/which-type-of-trustee-do-you-need-to-add")
   }
 })
 
@@ -786,19 +786,19 @@ router.post('/add-title-numbers', function (req, res) {
   const location = req.body.whereDoYouLive
 
   if (location === 'england') {
-    res.redirect('/phase-3/update-v3/england-title-numbers-no-land')
+    res.redirect('/phase-3/update-v4/england-title-numbers-no-land')
 
   } else if (location === 'scotland') {
     res.redirect('/scotland-title-numbers')
 
   } else if (location === 'northern-ireland') {
-    res.redirect('/phase-3/update-v3/ireland-no-land')
+    res.redirect('/phase-3/update-v4/ireland-no-land')
 
   } else if (location === 'abroad') {
-    res.redirect('/phase-3/update-v3/24-youre-about-to-review-beneficial-owner-and-managing-officer-information')
+    res.redirect('/phase-3/update-v4/24-youre-about-to-review-beneficial-owner-and-managing-officer-information')
 
   } else {
-    res.redirect('/phase-3/update-v3/add-title-numbers')
+    res.redirect('/phase-3/update-v4/add-title-numbers')
   }
 
 })
@@ -809,19 +809,19 @@ router.post('/add-title-numbers-1', function (req, res) {
   const location = req.body.whereDoYouLive
 
   if (location === 'england') {
-    res.redirect('/phase-3/update-v3/england-title-numbers')
+    res.redirect('/phase-3/update-v4/england-title-numbers')
 
   } else if (location === 'scotland') {
     res.redirect('/scotland-title-numbers')
 
   } else if (location === 'northern-ireland') {
-    res.redirect('/phase-3/update-v3/ireland-no-land')
+    res.redirect('/phase-3/update-v4/ireland-no-land')
 
   } else if (location === 'abroad') {
-    res.redirect('/phase-3/update-v3/24-youre-about-to-review-beneficial-owner-and-managing-officer-information')
+    res.redirect('/phase-3/update-v4/24-youre-about-to-review-beneficial-owner-and-managing-officer-information')
 
   } else {
-    res.redirect('/phase-3/update-v3/add-title-numbers-1')
+    res.redirect('/phase-3/update-v4/add-title-numbers-1')
   }
 
 })
@@ -832,45 +832,45 @@ router.post('/add-title-numbers-2', function (req, res) {
   const location = req.body.whereDoYouLive
 
   if (location === 'england') {
-    res.redirect('/phase-3/update-v3/england-title-numbers')
+    res.redirect('/phase-3/update-v4/england-title-numbers')
 
   } else if (location === 'scotland') {
     res.redirect('/scotland-title-numbers')
 
   } else if (location === 'northern-ireland') {
-    res.redirect('/phase-3/update-v3/ireland-folio-numbers')
+    res.redirect('/phase-3/update-v4/ireland-folio-numbers')
 
   } else if (location === 'abroad') {
-    res.redirect('/phase-3/update-v3/24-youre-about-to-review-beneficial-owner-and-managing-officer-information')
+    res.redirect('/phase-3/update-v4/24-youre-about-to-review-beneficial-owner-and-managing-officer-information')
 
   } else {
-    res.redirect('/phase-3/update-v3/add-title-numbers-2')
+    res.redirect('/phase-3/update-v4/add-title-numbers-2')
   }
 
 })
 
 router.post('/08-before-you-start', function (req, res) {
 
-res.redirect('/phase-3/update-v3/09-what-is-the-overseas-entity-id')
+res.redirect('/phase-3/update-v4/09-what-is-the-overseas-entity-id')
 
 })
 
 
-router.post('/phase-3/update-v3/40-individuals-or-entities-involved-in-the-trust', function (req, res) {
+router.post('/phase-3/update-v4/40-individuals-or-entities-involved-in-the-trust', function (req, res) {
 
   const trustTypes = req.body['trustTypes']
 
   if (trustTypes === 'former-beneficial-owner') {
-    res.redirect('/phase-3/update-v3/41-tell-us-about-the-former-beneficial-owner')
+    res.redirect('/phase-3/update-v4/41-tell-us-about-the-former-beneficial-owner')
 
   } else if (trustTypes === 'individual-trusts') {
-    res.redirect('/phase-3/update-v3/42-tell-us-about-the-individual')
+    res.redirect('/phase-3/update-v4/42-tell-us-about-the-individual')
 
   } else if (trustTypes === 'ole-trusts') {
-    res.redirect('/phase-3/update-v3/43-tell-us-about-the-legal-entity')
+    res.redirect('/phase-3/update-v4/43-tell-us-about-the-legal-entity')
 
   } else if (trustTypes === 'confirmed') {
-    res.redirect('/phase-3/update-v3/44-trusts-associated-with-the-overseas-entity')
+    res.redirect('/phase-3/update-v4/44-trusts-associated-with-the-overseas-entity')
 
   } else {
     res.redirect('back')

@@ -1,0 +1,260 @@
+{% extends "layout.html" %}
+
+{% block pageTitle %}
+  Start – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block header %}
+  <!-- Blank header with no service name for the start page -->
+  {{ govukHeader() }}
+{% endblock %}
+
+{% block beforeContent %}
+
+{{ govukBreadcrumbs({
+  items: [
+    {
+      text: "Home",
+      href: "https://www.gov.uk/"
+    },
+    {
+      text: "Business auditing, accounting and reporting",
+      href: "https://www.gov.uk/topic/business-enterprise/business-auditing-accounting-reporting"
+    }
+  ]
+}) }}
+
+
+{% endblock %}
+
+{% block content %}
+
+
+  <div class="govuk-grid-row">
+
+
+    <div class="govuk-grid-column-two-thirds-from-desktop">
+
+
+
+      <span class="govuk-caption-l">Guidance</span>
+      <h1 class="govuk-heading-xl govuk-!-margin-top-0 govuk-!-margin-bottom-8">
+        File an overseas entity update statement 
+      </h1>
+      <p class="govuk-body-l">Use this service to file an update statement for an overseas entity.</p>
+    
+    
+    
+    
+      <ul class="govuk-list govuk-body-s">
+        <li>
+          From: <a href="https://www.gov.uk/government/organisations/companies-house" class="govuk-link">Companies House</a>
+        </li>
+        <li>
+          Published
+          25 November 2026
+        </li>
+        {# <li>
+          Last updated
+          1 August 2026 — <a href="javascript:void(0)" class="govuk-link">See all updates</a>
+        </li> #}
+        <li>
+        </li>
+      </ul>
+    
+    
+        <p class="govuk-body-s email-notification"><a href="javascript:void(0)" class="govuk-link">Get emails about this page</a></p>
+    
+    
+    
+    
+      <p class="govuk-body-s govuk-!-margin-bottom-2">Contents</p>
+      <ul class="govuk-list govuk-list govuk-!-margin-bottom-8">
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--dashed">
+          <a class="govuk-link govuk-body-s govuk-link--no-underline" href="#oe-update">When you need to file</a>
+        </li>
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--dashed">
+          <a class="govuk-link govuk-body-s govuk-link--no-underline" href="#when-to-file">What you’ll need to review and update</a>
+        </li>
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--dashed">
+          <a class="govuk-link govuk-body-s govuk-link--no-underline" href="#use-service">New requirements for update statements</a>
+        </li>
+        <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--dashed">
+          <a class="govuk-link govuk-body-s govuk-link--no-underline" href="#what-information">Detailed guidance</a>
+        </li>
+            <li class="gem-c-contents-list__list-item gem-c-contents-list__list-item--dashed">
+          <a class="govuk-link govuk-body-s govuk-link--no-underline" href="#trusts">What you’ll need</a>
+        </li>
+      </ul>
+    
+    
+    </div>
+    <div class="govuk-grid-column-one-third">
+
+      <aside class="app-related-items" role="complementary">
+        <h2 class="govuk-heading-m" id="subsection-title">
+          Related links
+        </h2>
+        <nav role="navigation" aria-labelledby="subsection-title">
+          <ul class="govuk-list govuk-!-font-size-16">
+            <li>
+              <a href="javascript:void(0)">
+                Search the Register of Overseas Entities
+              </a>
+            </li>
+            <li>
+              <a href="javascript:void(0)">
+                Guidance
+              </a>
+            </li>
+            <li>
+              <a href="javascript:void(0)" class="govuk-!-font-weight-bold">
+                More <span class="govuk-visually-hidden">in Subsection</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+
+    </div>
+
+    <div class="govuk-grid-column-two-thirds-from-desktop">
+
+      <hr class="govuk-section-break govuk-section-break--m govuk-section-break--visible govuk-!-margin-top-0">
+
+
+
+
+
+<!-- ******* When you need to file -->
+      <h3 id="oe-update" class="govuk-heading-m">When you need to file</h3>
+      <p class="govuk-body">You must file an update statement every year, even if nothing has changed.</p>
+      <p>
+        The update statement is due within a year of the date the entity was registered, or within a year of the last update statement. </p>
+        <p>You can find the update statement date by searching for the entity on the <a href="https://find-and-update.company-information.service.gov.uk" class="govuk-link">Companies House register</a>.
+         </p>
+
+
+
+<!-- *******What you’ll need to review and update *******  -->
+      <h3 id="when-to-file" class="govuk-heading-m">What you’ll need to review and update</h3>
+      <p class="govuk-body">You’ll need to review information about the overseas entity and tell us if anything has changed. For example, the overseas entity address. </p>
+      <p>You’ll also need to review, update, or add details of any new: 
+        </p>
+        <ul class="govuk-list govuk-list--bullet">
+          <li>managing officers</li>
+          <li>beneficial owners </li>
+          <li>trusts involved in the entity
+            </li>
+</ul>
+
+<p>You cannot use this service if any beneficial owners or managing officers have their personal information protected at Companies House. This includes any who are waiting for the results of an application. Contact <a href="" class="govuk-link">enquiries@companieshouse.gov.uk</a> for further guidance.
+  </p>
+
+
+
+  <div class="ch-info-panel">
+    <!-- <h2 class="govuk-panel__title">
+        <img src="/public/images/identity-alt.png" alt="" height="50">
+
+      
+
+      </h2> -->
+
+      <div class="govuk-panel__body">
+
+
+
+
+
+
+<!-- ******* New requirements for update statements *******  -->
+      <h3 id="use-service" class="govuk-heading-m">New requirements for update statements</h3>
+      <h4 class="govuk-heading-s">References for land or property owned by the entity</h4>
+      <p class="govuk-body">You need to provide official Land Registry reference numbers for all UK land and property where the overseas entity is named as the registered owner or leaseholder. This applies to land or property:</p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>that is owned outright (freehold)</li>
+        <li>that is held under a lease originally granted for more than 7 years in England and Wales, or more than 21 years in Northern Ireland</li>
+        <li>in Scotland where the overseas entity is registered as a tenant</li>
+        </ul>
+
+
+      <p>The official reference for land and property in England, Wales and Scotland is known as the title number. For land and property in Northern Ireland, it's called a folio number.</p>
+
+      <p>Any reference numbers you add in the update statement must be verified by a UK-regulated agent, no more than 3 months before you submit the statement.
+         </p>
+
+         
+
+         <h4 class="govuk-heading-s">Trust information </h4>
+
+         <p>If there are trusts involved with the overseas entity, you now need to tell us if there have been any changes to trust beneficiary information during the update period. For example, if someone became a beneficiary during the update period, you would include their details even if they are no longer a beneficiary when you submit the update.</p>
+         <p>
+          You’ll also need to provide more information about the settlors or grantors. You’ll need to provide details of: 
+          </p>
+          <ul class="govuk-list govuk-list--bullet">
+            <li>settlors or grantors from when the trust was settled</li>
+            <li>registrable beneficial owners (or the equivalent) of any settlors or grantors that are legal entities
+              </li>
+            </ul>
+            <p>The requirements apply to trusts we already hold details for, and any trusts you add. </p>
+          </div>
+          </div>
+
+<!-- ******* Detailed guidance*******  -->
+      <h3 id="what-information" class="govuk-heading-m">Detailed guidance</h3>
+      <p class="govuk-body">For more information about the details you need to include in the update and how to verify the information, read: </p>
+
+      <ul class="govuk-list govuk-list--bullet">
+        <li><a href="guidance">guidance on filing an overseas entity update statement</a></li>
+        <li><a href="https://www.gov.uk/government/publications/register-of-overseas-entities-guidance-on-registration-and-verification">Register of Overseas Entities: guidance on registration and verification</a></li>
+        </ul>
+
+
+
+<!-- ******* What to do if there are trusts involved in the overseas entity  *******  -->
+      <h3 id="trusts" class="govuk-heading-m">What you’ll need</h3>     
+
+  <p class="govuk-body">You'll need:</p> 
+
+  <ul class="govuk-list govuk-list--bullet">
+    <li>to sign in to or create a Companies House account</li>
+    <li>the Overseas Entity ID</li>
+    <li>the overseas entity's <a href="">authentication code</a></li>
+    <li>the name and email address of someone we can contact about the update</li>
+    <li>title or folio numbers for any UK land or property the entity owns</li>
+     <li>to tell us about the UK-regulated agent that completed <a href="">verification checks</a>, if relevant</li>
+     <li>a credit or debit card to pay the £134 fee - for now, you cannot pay with a Companies House payment account
+      </li>
+    </ul>
+
+    <div class="govuk-inset-text">
+      <p>Any changes you make or new information you add must have been verified by a UK-regulated agent no more than 3 months before the date of the update statement.</p>
+      <p>This includes any title or folio numbers you add as part of the update. </p>
+      </div>
+
+
+    <p class="govuk-body">You'll also need to provide an <a href="#" class="govuk-link">agent assurance code</a> if you're the UK-regulated agent who carried out the verification checks.</p>
+
+
+    <p class="govuk-body">This service could take a while to complete. It will time out if you do not use it for 60 minutes. You can save your answers and resume your application later.
+
+ </p>
+
+<!--
+  <div class="govuk-warning-text rp-start">
+  <span class="govuk-warning-text__icon" aria-hidden="true" style="margin-left:20px;">!</span> <!-- if this tests well, this inline style should be added to application.scss-->
+  <!-- <strong class="govuk-warning-text__text">
+ If the overseas entity is the registered owner of any UK property or land, you'll need to provide the <a href="..">title numbers</a> as part of its next update statement.  </strong>
+</div> -->
+
+
+      {{ govukButton({
+        text: "Start now",
+        href: "01-sign-in-to-companies-house",
+        isStartButton: true
+      }) }}
+
+
+
+{% endblock %}

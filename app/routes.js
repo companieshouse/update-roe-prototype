@@ -33,7 +33,7 @@ router.use('/', require('./routes/remove-phase3-v1.js'))
 
 router.use('/', require('./routes/phase3-update-v3.js'))
 
-
+router.use('/', require('./routes/phase3-update-v4.js'))
 
 module.exports = router
 

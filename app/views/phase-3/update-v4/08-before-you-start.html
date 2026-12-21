@@ -1,0 +1,99 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Before you start – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+{% block content %}
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+ 
+            
+    <form class="form" action="/08-before-you-start" method="post">
+        <h1 class="govuk-heading-xl">New requirements for update statements</h1>
+
+   <h2 class="govuk-heading-m">Land and property owned by the overseas entity </h2>
+
+      <p class="govuk-body">You need to provide official Land Registry reference numbers for all UK land and property where the overseas entity is named as the registered owner or leaseholder. This applies to land or property:</p>
+      <ul class="govuk-list govuk-list--bullet">
+
+      <li>that is owned outright (freehold)</li>
+      <li>that is held under a lease originally granted for more than 7 years in England and Wales, or more than 21 years in Northern Ireland</li>
+      <li>in Scotland where the overseas entity is registered as a tenant</li>
+</ul>
+
+      <p>The official reference for land and property in England, Wales and Scotland is known as the title number. For land and property in Northern Ireland, it's called a folio number.
+        </p>
+
+
+<h2 class="govuk-heading-m">If there are trusts involved with the overseas entity  </h2>
+
+<p class="govuk-body">You need to tell us about any changes to beneficiary information during the period covered by this update. This includes details of anyone who was a beneficiary during the period, even if they are no longer a beneficiary when you submit the update.</p>
+<p>For existing trusts, and any trusts you add, you’ll need to provide details of: </p>
+<ul class="govuk-list govuk-list--bullet">
+  <li>settlors or grantors from when the trust was settled</li>
+<li>registrable beneficial owners (or the equivalent) for settlors or grantors that are legal entities</li>
+</ul>
+  
+
+<!-- Suggestion -->
+<div class="govuk-form-group govuk-!-padding-top-2">
+  <fieldset
+    class="govuk-fieldset"
+    aria-describedby="confirm-information-hint">
+
+    <legend class="govuk-fieldset__legend govuk-fieldset__legend--m">
+      Confirm you've understood the requirements
+    </legend>
+
+    <div id="confirm-information-hint" class="govuk-hint">
+      <p>I understand I need to provide:</p>
+
+      <ul class="govuk-list govuk-list--bullet">
+        <li>
+          references for any UK land or property owned or leased by the overseas entity
+        </li>
+        <li>
+          more information about settlors or grantors, and changes to
+          beneficiary information (if there are trusts involved in the entity)
+        </li>
+      </ul>
+    </div>
+
+    <div class="govuk-checkboxes" data-module="govuk-checkboxes">
+      <div class="govuk-checkboxes__item">
+        <input
+          class="govuk-checkboxes__input"
+          id="confirm-information-required"
+          name="confirmInformationRequired"
+          type="checkbox"
+          value="yes">
+
+        <label
+          class="govuk-label govuk-checkboxes__label"
+          for="confirm-information-required">
+          I understand the requirements.
+        </label>
+      </div>
+    </div>
+
+  </fieldset>
+</div>
+
+
+
+  {{ govukButton({
+    text: "Continue"
+  }) }}
+
+</form>
+
+  
+  </div>
+
+{% endblock %}

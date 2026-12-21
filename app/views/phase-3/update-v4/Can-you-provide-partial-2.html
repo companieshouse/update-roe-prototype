@@ -1,0 +1,72 @@
+
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+Will you be making any changes to the overseas entity? – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+{% block content %}
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+
+      <form class="form" action="adding-new-title-numbers-england-alt" method="post"> 
+        
+  <span class="govuk-caption-l">{{ data['overseas-name'] }} - OE001485</span>
+        <h1 class="govuk-heading-xl govuk-!-margin-bottom-3">Can you provide missing information?</h1>
+<p class="govuk-body">Our systems show you have missing information for this overseas entity. You need to provide this information because... If you are unsure what information is missing you can <a href=>view it here</a></p>
+<p class="govuk-body">If you are able to confirm any of this missing information this must be confirmed in this update statement.</p>
+
+        <div class="govuk-form-group">
+  <fieldset class="govuk-fieldset">
+    <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
+  
+    </legend>
+    <div class="govuk-radios" data-module="govuk-radios">
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="whereDoYouLive" name="whereDoYouLive" type="radio" value="england">
+        <label class="govuk-label govuk-radios__label" for="whereDoYouLive">
+          Yes - I can provide missing information
+        </label>
+      </div>
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="whereDoYouLive-2" name="whereDoYouLive" type="radio" value="scotland">
+        <label class="govuk-label govuk-radios__label" for="whereDoYouLive-2">
+         No - I still do not have the missing information
+        </label>
+      </div>
+   
+    </div>
+  </fieldset>
+</div>
+
+        {#
+          <details class="govuk-details" data-module="govuk-details">
+            <summary class="govuk-details__summary">
+              <span class="govuk-details__summary-text">
+              What verification checks are needed?
+              </span>
+            </summary>
+            <div class="govuk-details__text">
+            Verification checks are needed on any changes made to information about the overseas entity, its beneficial owners or managing officers. 
+            </div>
+            <div class="govuk-details__text">
+            Verification checks can only be carried out by a UK-regulated agent, and must have been completed no more than 3 months before the date of this update statement.   </div>
+              </div>
+          </details>
+          #}
+
+  {{ govukButton({
+            text: "Save and continue"
+          }) }}
+
+      </form>
+
+    </div>
+  </div>
+
+{% endblock %}

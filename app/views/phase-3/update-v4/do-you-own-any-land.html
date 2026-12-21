@@ -1,0 +1,108 @@
+
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+Will you be making any changes to the overseas entity? – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+{% block content %}
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+
+
+      
+    <form action="do-you-own-any-land" method="post">
+
+  <span class="govuk-caption-l">{{ data['overseas-name'] }} - OE001485</span>
+        <h1 class="govuk-heading-xl govuk-!-margin-bottom-5">UK land or property owned or leased by the overseas entity</h1>
+
+      <p class="govuk-!-margin-bottom-5 govuk-!-margin-top-1">If the overseas entity is the registered owner or leaseholder of UK land or property, you need to provide the official Land Registry reference numbers. You also need to do this for land and property in Scotland if the entity is registered as a tenant.</p>
+
+
+      <p>You’ll need to provide the:</p>
+      <ul class="govuk-list govuk-list--bullet">
+       <li>title number for land and property in England, Wales or Scotland</li>
+       <li>folio number for land and property in Northern Ireland</li>
+       </ul>
+
+
+       <details class="govuk-details">
+        <summary class="govuk-details__summary">
+          <span class="govuk-details__summary-text">
+            What land or property do I need to include?
+          </span>
+        </summary>
+        <div class="govuk-details__text">
+       <p>You'll need to provide references for land or property:</p>
+       <ul class="govuk-list govuk-list--bullet">
+        <li>that is owned outright (freehold)
+        </li>
+        <li>that is held under a lease originally granted for more than 7 years in England and Wales, or more than 21 years in Northern Ireland
+        </li>
+        <li>in Scotland where the overseas entity is registered as a tenant
+        </li>
+        </ul>
+        </div>
+      </details>
+
+
+       <h2 class="govuk-heading-m">Is the overseas entity the registered owner or leaseholder of UK land or property?</h2>
+
+
+<div class="govuk-form-group">
+  <fieldset class="govuk-fieldset govuk-!-margin-bottom-7">
+    <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
+    </legend>
+
+    <div class="govuk-radios" data-module="govuk-radios">
+
+      <div class="govuk-radios__item">
+        <input
+          class="govuk-radios__input"
+          id="ownsUkLandOrProperty"
+          name="ownsUkLandOrProperty"
+          type="radio"
+          value="yes">
+
+        <label class="govuk-label govuk-radios__label" for="ownsUkLandOrProperty">
+          Yes - the entity owns or leases UK land or property
+        </label>
+        <div class="govuk-hint govuk-radios__hint">
+          You'll need to provide reference numbers later in the service
+        </div>
+      </div>
+
+      <div class="govuk-radios__item">
+        <input
+          class="govuk-radios__input"
+          id="ownsUkLandOrProperty-2"
+          name="ownsUkLandOrProperty"
+          type="radio"
+          value="no">
+
+        <label class="govuk-label govuk-radios__label" for="ownsUkLandOrProperty-2">
+          No - the entity does not own or lease UK land or property
+        </label>
+      </div>
+
+    </div>
+  </fieldset>
+</div>
+
+    {{ govukButton({
+          text: "Save and continue"
+    }) }}
+
+
+
+        </form>
+
+    </div>
+  </div>
+
+{% endblock %}

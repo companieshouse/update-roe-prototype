@@ -1,0 +1,103 @@
+
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Beneficial owners or managing officers involved in the overseas entity – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+<form class="form" action="/add-title-numbers-1" method="post">
+
+      <span class="govuk-caption-l">
+        {{ data['overseas-name'] }} - {{ data['overseas-id'] }}
+      </span>
+
+      <h1 class="govuk-heading-xl">
+        UK land or property owned by the Overseas Entity
+      </h1>
+
+
+      <dl class="govuk-summary-list">
+
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            England and Wales
+          </dt>
+          <dd class="govuk-summary-list__value">
+            1 title number
+          </dd>
+          <dd class="govuk-summary-list__actions">
+            <a class="govuk-link" href="#">
+              View or change<span class="govuk-visually-hidden"> England and Wales</span>
+            </a>
+          </dd>
+        </div>
+
+       
+
+      </dl>
+
+      <div class="govuk-!-margin-top-6">
+
+<div class="govuk-form-group">
+  <fieldset class="govuk-fieldset">
+    <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
+      <h1 class="govuk-fieldset__heading">
+        Add a reference number for UK land or property
+      </h1>
+    </legend>
+    <div class="govuk-radios" data-module="govuk-radios">
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="whereDoYouLive" name="whereDoYouLive" type="radio" value="england">
+        <label class="govuk-label govuk-radios__label" for="whereDoYouLive">
+          England or Wales
+        </label>
+      </div>
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="whereDoYouLive-2" name="whereDoYouLive" type="radio" value="scotland">
+        <label class="govuk-label govuk-radios__label" for="whereDoYouLive-2">
+          Scotland
+        </label>
+      </div>
+   
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="whereDoYouLive-4" name="whereDoYouLive" type="radio" value="northern-ireland">
+        <label class="govuk-label govuk-radios__label" for="whereDoYouLive-4">
+          Northern Ireland
+        </label>
+      </div>
+      <div class="govuk-radios__divider">or</div>
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="whereDoYouLive-6" name="whereDoYouLive" type="radio" value="abroad">
+        <label class="govuk-label govuk-radios__label" for="whereDoYouLive-6">
+          I've added reference numbers for all land or property owned or leased by the overseas entity
+        </label>
+      </div>
+    </div>
+  </fieldset>
+</div>
+
+        <div class="govuk-button-group">
+
+          {{ govukButton({
+            text: "Continue"
+          }) }}
+
+        </div>
+
+      </div>
+
+    </form>
+
+  </div>
+</div>
+
+{% endblock %}

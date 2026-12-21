@@ -1,0 +1,184 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %} Individuals or entities relevant to the trust – {{ serviceName }} – GOV.UK {% endblock %}
+
+{% block beforeContent %} {% include "includes/before-content.html" %} {% endblock %}
+
+{% block content %}
+
+<div class="govuk-grid-row">
+<div class="govuk-grid-column-two-thirds">
+
+<span class="govuk-caption-l">{{ data['trust-name'] }}</span>
+
+    <h1 class="govuk-heading-xl">
+      Individuals or entities added to the trust
+    </h1>
+
+<form class="form"
+      action="/phase-3/update-v4/40-individuals-or-entities-involved-in-the-trust"
+      method="post">
+
+  <h2 class="govuk-heading-m">
+    Individuals
+  </h2>
+
+  {{ govukTable({
+    captionClasses: "govuk-table__caption--m",
+    firstCellIsHeader: true,
+    head: [
+      {
+        text: "Name",
+        classes: "govuk-visually-hidden"
+      },
+      {
+        text: "Role in trust",
+        classes: "govuk-visually-hidden"
+      },
+      {
+        text: "Involvement",
+        classes: "govuk-visually-hidden"
+      },
+      {
+        text: "Change",
+        classes: "govuk-visually-hidden"
+      }
+    ],
+rows: [
+  [
+    { text: "Rebecca Cann" },
+    { text: "Grantor" },
+    {
+      html: govukTag({
+        text: "Current",
+        classes: "govuk-tag--green"
+      })
+    },
+    {
+      html: '<a href="/register/trusts/trust-details-edit#involved">Change</a>',
+      format: "html",
+      visuallyHiddenText: "Rob Wilson"
+    }
+  ],
+    [
+    { text: "Rob Wilson" },
+    { text: "Beneficiary" },
+    {
+      html: govukTag({
+        text: "Former",
+        classes: "govuk-tag--grey"
+      })
+    },
+    {
+      html: '<a href="/register/trusts/trust-details-edit#involved">Change</a>',
+      format: "html",
+      visuallyHiddenText: "Rob Wilson"
+    }
+  ]
+]
+  }) }}
+
+  <h2 class="govuk-heading-m">
+    Legal entities
+  </h2>
+
+  {{ govukTable({
+    captionClasses: "govuk-table__caption--m",
+    firstCellIsHeader: true,
+    head: [
+      {
+        text: "Name",
+        classes: "govuk-visually-hidden"
+      },
+      {
+        text: "Role in trust",
+        classes: "govuk-visually-hidden"
+      },
+      {
+        text: "Involvement",
+        classes: "govuk-visually-hidden"
+      },
+      {
+        text: "Change",
+        classes: "govuk-visually-hidden"
+      }
+    ],
+    rows: [
+      [
+        { text: "Acme Limited" },
+        { text: "Trustee" },
+        {
+          html: govukTag({
+            text: "Current",
+            classes: "govuk-tag--green"
+          })
+        },
+        {
+          html: '<a href="/register/trusts/trust-details-edit#involved">Change</a>',
+          format: "html",
+          visuallyHiddenText: "ACME Limited"
+        }
+      ],
+      [
+        { text: "Salcombe Ltd" },
+        { text: "Settlor" },
+        {
+          html: govukTag({
+            text: "Current",
+            classes: "govuk-tag--green"
+          })
+        },
+        {
+          html: '<a href="/register/trusts/trust-historical-beneficial-owner-edit">Change</a>',
+          format: "html",
+          visuallyHiddenText: "Salcombe Ltd"
+        }
+      ]
+    ]
+  }) }}
+
+  {{ govukRadios({
+    idPrefix: "trustTypes",
+    name: "trustTypes",
+    fieldset: {
+      legend: {
+        text: "What do you want to do next?",
+        isPageHeading: false,
+        classes: "govuk-fieldset__legend--m"
+      }
+    },
+    items: [
+      {
+        value: "former-beneficial-owner",
+        text: "Add former beneficial owner"
+      },
+      {
+        value: "individual-trusts",
+        text: "Add individual"
+      },
+      {
+        value: "ole-trusts",
+        text: "Add legal entity"
+      },
+      {
+        divider: "or"
+      },
+      {
+        value: "confirmed",
+        text: "I confirm that I have added all individuals and entities who are currently or have previously been involved in this trust."
+      }
+    ]
+  }) }}
+
+
+  {{ govukButton({
+    text: "Save and continue"
+  }) }}
+
+</form>
+
+
+</div>
+</div>
+
+{% endblock %}
