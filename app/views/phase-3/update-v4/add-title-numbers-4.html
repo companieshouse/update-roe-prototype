@@ -1,0 +1,121 @@
+
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Beneficial owners or managing officers involved in the overseas entity – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+<form class="form" action="/add-title-numbers-2" method="post">
+
+      <span class="govuk-caption-l">
+    Ashcroft Limited - 0E001485  </span>
+
+      <h1 class="govuk-heading-xl">
+        UK land or property owned by the Overseas Entity
+      </h1>
+
+
+      <dl class="govuk-summary-list">
+
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            England and Wales
+          </dt>
+          <dd class="govuk-summary-list__value">
+            1 title number
+          </dd>
+          <dd class="govuk-summary-list__actions">
+            <a class="govuk-link" href="#">
+              View or change<span class="govuk-visually-hidden"> England and Wales</span>
+            </a>
+          </dd>
+        </div>
+ <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            Northern Ireland
+          </dt>
+          <dd class="govuk-summary-list__value">
+            1 folio number
+          </dd>
+          <dd class="govuk-summary-list__actions">
+            <a class="govuk-link" href="#">
+              View or change<span class="govuk-visually-hidden"> Northern Ireland</span>
+            </a>
+          </dd>
+        </div>
+
+       
+
+
+      </dl>
+
+      <div class="govuk-!-margin-top-6">
+
+        <div class="govuk-form-group">
+  <fieldset class="govuk-fieldset">
+    <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
+      <h1 class="govuk-fieldset__heading">
+        Add a reference number for UK land or property
+      </h1>
+    </legend>
+    <div class="govuk-radios" data-module="govuk-radios">
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="whereDoYouLive" name="whereDoYouLive" type="radio" value="england">
+        <label class="govuk-label govuk-radios__label" for="whereDoYouLive">
+          England or Wales
+        </label>
+      </div>
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="whereDoYouLive-2" name="whereDoYouLive" type="radio" value="scotland">
+        <label class="govuk-label govuk-radios__label" for="whereDoYouLive-2">
+          Scotland
+        </label>
+      </div>
+   
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="whereDoYouLive-4" name="whereDoYouLive" type="radio" value="northern-ireland">
+        <label class="govuk-label govuk-radios__label" for="whereDoYouLive-4">
+          Northern Ireland
+        </label>
+      </div>
+   
+    </div>
+  </fieldset>
+</div>
+<br>
+
+    <div class="govuk-button-group">
+
+        {{ govukButton({
+          text: "Add",
+          href: "31-tell-us-about-the-individual-person"
+        }) }}
+
+
+
+        {{ govukButton({
+              html: 'No more <span class="govuk-visually-hidden">beneficial owners or managing officers</span> to add',
+           classes: "govuk-button--secondary",
+           href: "45-review-trust-information"
+        }) }}
+
+
+      </div>
+
+      </div>
+
+    </form>
+
+  </div>
+</div>
+
+{% endblock %}
