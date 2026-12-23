@@ -1,0 +1,45 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  You're about to review overseas entity information – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+
+
+<span class="govuk-caption-l">{{ data['overseas-name'] }} - OE001485</span>
+      <h1 class="govuk-heading-xl">
+        Do you want to remove the title number TE123456K?
+      </h1>
+
+
+    <p class="govuk-body">
+     If you remove <strong>TE123456K</strong> it will no longer be held on the list of land or property owned by Ashcroft. It must only be removed if they are not the registered owner.</p>
+
+  <br>
+
+<div class="govuk-button-group govuk-!-margin-top-4">
+
+  {{ govukButton({
+    text: "Remove",
+    href: "23-review-overseas-entity-information"
+  }) }}
+
+  {{ govukButton({
+    text: "Cancel",
+    classes: "govuk-button--secondary",
+    href: "23-review-overseas-entity-information"
+  }) }}
+
+</div>
+
+    </div>
+  </div>
+
+{% endblock %}

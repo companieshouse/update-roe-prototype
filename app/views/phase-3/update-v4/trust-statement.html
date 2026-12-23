@@ -1,0 +1,59 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Before you start – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+{% block content %}
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+ 
+            
+    <form class="form" action="/08-before-you-start" method="post">
+        <h1 class="govuk-heading-xl">Confirm trust information complete</h1>
+
+
+
+  
+
+
+    <div class="govuk-checkboxes" data-module="govuk-checkboxes">
+      <div class="govuk-checkboxes__item">
+        <input
+          class="govuk-checkboxes__input"
+          id="confirm-information-required"
+          name="confirmInformationRequired"
+          type="checkbox"
+          value="yes">
+
+        <label
+          class="govuk-label govuk-checkboxes__label"
+          for="confirm-information-required">
+          I confirm that I have added all the individuals and entities who are currently or have previously been involved in this trust.
+        </label>
+      </div>
+
+
+  </fieldset>
+</div>
+
+<br>
+<br>
+<br>
+  {{ govukButton({
+    text: "Continue"
+  }) }}
+
+</form>
+<p class="govuk-body">
+<a href="#" class="govuk-link">Provide more information</a>.
+</p>
+  
+  </div>
+
+{% endblock %}

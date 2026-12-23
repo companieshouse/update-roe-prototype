@@ -1,0 +1,47 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+
+You now need to submit trust information – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+
+{% block content %}
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+<h1 class="govuk-heading-xl">Submitting partial information</h1>
+
+
+      <p class="govuk-body">You have stated you do not have all the information about the trust. Where you have been unable to verify the information leave the box blank unless otherwise specified.</p>
+     
+     <p class="govuk-body">You must provide all information that is reasonably obtainable. You also cannot proceed without providing the name and role within the trust. You are still expected to find the missing information before the next update.</p>
+    
+<div class="govuk-warning-text">
+  <span class="govuk-warning-text__icon" aria-hidden="true">!</span>
+  <strong class="govuk-warning-text__text">
+    <span class="govuk-visually-hidden">Warning</span>
+    Not providing information which can reasonably expected to be obtained could have consequences in the future.
+  </strong>
+</div>
+
+ 
+ 
+
+
+      {{ govukButton({
+        text: "Continue",
+        href: '39-tell-us-about-the-trust'
+      }) }}
+<p class="govuk-body">
+  <a href="#" class="govuk-link">I actually can provide all required information.</a>
+</p>
+
+    </div>
+  </div>
+
+{% endblock %}

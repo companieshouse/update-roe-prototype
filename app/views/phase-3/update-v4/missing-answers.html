@@ -1,0 +1,224 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+
+You now need to submit trust information – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+
+{% block content %}
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+<h1 class="govuk-heading-xl">Missing Information</h1>
+
+
+
+      <p class="govuk-body">You have not provided the following information. Check this is correct and select change if this information can be obtained.</p>
+     
+   
+
+
+  
+
+
+  
+
+    {{ govukSummaryList({
+      rows: [
+        {
+          key: {
+            text: "Last name"
+          },
+          value: {
+            html: notProvided
+          },
+          actions: {
+            items: [
+              {
+                href: "#",
+                text: "Change",
+                visuallyHiddenText: "last name"
+              }
+            ]
+          }
+        },
+        {
+          key: {
+            text: "Date of birth"
+          },
+          value: {
+            html: notProvided
+          },
+          actions: {
+            items: [
+              {
+                href: "#",
+                text: "Change",
+                visuallyHiddenText: "date of birth"
+              }
+            ]
+          }
+        },
+        {
+          key: {
+            text: "Nationality"
+          },
+          value: {
+            html: notProvided
+          },
+          actions: {
+            items: [
+              {
+                href: "#",
+                text: "Change",
+                visuallyHiddenText: "nationality"
+              }
+            ]
+          }
+        },
+        {
+          key: {
+            text: "Home address"
+          },
+          value: {
+            html: notProvided
+          },
+          actions: {
+            items: [
+              {
+                href: "#",
+                text: "Change",
+                visuallyHiddenText: "home address"
+              }
+            ]
+          }
+        },
+        {
+          key: {
+            text: "Is their correspondence address the same as their home address?"
+          },
+          value: {
+            html: notProvided
+          },
+          actions: {
+            items: [
+              {
+                href: "#",
+                text: "Change",
+                visuallyHiddenText: "correspondence address"
+              }
+            ]
+          }
+        },
+        {
+          key: {
+            text: "Are they still involved in the trust?"
+          },
+          value: {
+            html: notProvided
+          },
+          actions: {
+            items: [
+              {
+                href: "#",
+                text: "Change",
+                visuallyHiddenText: "whether they are still involved in the trust"
+              }
+            ]
+          }
+        }
+      ]
+    }) }}
+
+<br>
+
+
+<div class="govuk-form-group">
+  <fieldset class="govuk-fieldset" aria-describedby="signIn-hint">
+    <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
+      <h2 class="govuk-fieldset__heading">
+  Reason for missing information
+      </h2>
+    </legend>
+    <div id="signIn-hint" class="govuk-hint">
+      Select one of the following.
+    </div>
+    <div class="govuk-radios" data-module="govuk-radios">
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="signIn" name="signIn" type="radio" value="government-gateway" aria-describedby="signIn-item-hint">
+        <label class="govuk-label govuk-radios__label" for="signIn">
+          The trustee cannot reasonably be contacted
+        </label>
+        <div id="signIn-item-hint" class="govuk-hint govuk-radios__hint">
+         For example, they have passed away, contact details are out of date, or they are not responding.
+      </div>
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="signIn-2" name="signIn" type="radio" value="govuk-one-login" aria-describedby="signIn-2-item-hint">
+        <label class="govuk-label govuk-radios__label" for="signIn-2">
+          The trustee has not yet been identified
+        </label>
+        <div id="signIn-2-item-hint" class="govuk-hint govuk-radios__hint">
+          For example, reference to a future spouse, future child, or another trustee who will be determined at a later date.
+        </div>
+      </div>
+      <div class="govuk-radios" data-module="govuk-radios">
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="signIn" name="signIn" type="radio" value="government-gateway" aria-describedby="signIn-item-hint">
+        <label class="govuk-label govuk-radios__label" for="signIn">
+          The trustee's identity could not be fully verified
+        </label>
+        <div id="signIn-item-hint" class="govuk-hint govuk-radios__hint">
+          For example, supporting documents are missing, unavailable, or insufficient.
+        </div>
+      </div>
+      <div class="govuk-radios" data-module="govuk-radios">
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="signIn" name="signIn" type="radio" value="government-gateway" aria-describedby="signIn-item-hint">
+        <label class="govuk-label govuk-radios__label" for="signIn">
+         The trustee information no longer exists or is unavailable
+        </label>
+        <div id="signIn-item-hint" class="govuk-hint govuk-radios__hint">
+          For example, records have been lost, destroyed or were never retained.
+        </div>
+      </div>
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="signIn-2" name="signIn" type="radio" value="govuk-one-login" aria-describedby="signIn-2-item-hint">
+        <label class="govuk-label govuk-radios__label" for="signIn-2">
+          The trustee arrangement is complex and the trustee details are uncertain
+        </label>
+        <div id="signIn-2-item-hint" class="govuk-hint govuk-radios__hint">
+          For example, where legal advice is being sought to confirm the trustee position, or there is uncertainty about who should be disclosed.
+        </div>
+      </div>
+      <div class="govuk-radios" data-module="govuk-radios">
+      <div class="govuk-radios__item">
+        <input class="govuk-radios__input" id="signIn" name="signIn" type="radio" value="government-gateway" aria-describedby="signIn-item-hint">
+        <label class="govuk-label govuk-radios__label" for="signIn">
+       Other
+        </label>
+        <div id="signIn-item-hint" class="govuk-hint govuk-radios__hint">
+          If this option is selected Companies House will be in contact to seek further information.
+        </div>
+      </div>
+    </div>
+  </fieldset>
+</div>
+
+
+<br>
+        {{ govukButton({
+      text: "Continue",
+      href: "39-tell-us-about-the-trust"
+    }) }}
+
+  
+
+  </div>
+</div>
+
+{% endblock %}
