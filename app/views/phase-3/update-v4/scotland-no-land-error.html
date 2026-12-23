@@ -1,0 +1,92 @@
+{% extends "layout.html" %}
+
+{% block pageTitle %}
+
+Do you want to add another trust?
+ – {{ serviceName }} – GOV.UK
+{% endblock %}
+
+{% block beforeContent %}
+  {% include "includes/before-content.html" %}
+{% endblock %}
+
+{% block content %}
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <div class="govuk-error-summary" data-module="govuk-error-summary">
+  <div role="alert">
+    <h2 class="govuk-error-summary__title">
+      There is a problem
+    </h2>
+    <div class="govuk-error-summary__body">
+      <ul class="govuk-list govuk-error-summary__list">
+        <li>
+          <a href="#">Enter a title number which is owned by the overseas entity and is on the Scotland land registry</a>
+        </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+   
+<form action="/phase-3/ireland-no-land
+" method="post">
+
+<h1 class="govuk-heading-xl govuk-!-margin-bottom-5">Land or property in Scotland</h1>
+
+
+
+<h2 class="govuk-heading-m">Title numbers added so far</h2>
+
+<p class="govuk-body govuk-! govuk-!-margin-bottom-3">
+  No title numbers have been added for land or property owned by the overseas entity in Scotland.
+</p>
+
+
+
+
+<div class="govuk-inset-text">
+
+  <div class="govuk-form-group govuk-form-group--error">
+
+    <h2 class="govuk-heading-m">Add title numbers for land or property in Scotland</h2>
+
+    <div id="event-name-hint" class="govuk-hint">
+      Enter and add one title number at a time
+    </div>
+
+    
+<p id="national-insurance-number-error" class="govuk-error-message">
+    <span class="govuk-visually-hidden">Error:</span>Enter a title number which is owned by the overseas entity and is on the Scotland land registry
+  </p>
+    <input class="govuk-input govuk-input--error govuk-!-width-one-quarter"
+      id="event-name"
+      name="eventName"
+      type="text"
+      aria-describedby="event-name-hint">
+  </div>
+
+  {{ govukButton({
+  text: "Add title number",
+  classes: "govuk-button--secondary",
+  href: "/phase-3/update-v4/ireland-folio-numbers"
+}) }}
+</div>
+
+    {{ govukButton({
+  text: "Save and continue",
+  href: "/phase-3/update-v3/add-title-numbers-1"
+}) }}
+
+      </form>
+
+
+
+
+    </div>
+  </div>
+
+{% endblock %}
