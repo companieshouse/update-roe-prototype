@@ -461,8 +461,89 @@
 
 <h2 class="govuk-heading-l">UK land and property details</h2>
 
+<!-- ********** UK LAND AND PROPERTY V1 ********** -->
+
+<!--
 <h3 class="govuk-heading-m">
-  Title numbers of all UK land or property owned by the overseas entity in England and Wales
+  Reference numbers for UK land and property owned or leased by the overseas entity
+</h3>
+
+
+
+<dl class="govuk-summary-list govuk-!-margin-bottom-9">
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Title numbers for England and Wales
+    </dt>
+    <dd class="govuk-summary-list__value">
+      TE112233K
+    </dd>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="#">
+        Change
+        <span class="govuk-visually-hidden">England and Wales title numbers</span>
+      </a>
+    </dd>
+  </div>
+
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Title numbers for Scotland
+    </dt>
+    <dd class="govuk-summary-list__value">
+      MID15313
+    </dd>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="#">
+        Change
+        <span class="govuk-visually-hidden">England and Wales title numbers</span>
+      </a>
+    </dd>
+  </div>
+
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Folio numbers for Northern Ireland
+    </dt>
+    <dd class="govuk-summary-list__value">
+      AN21789
+    </dd>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="#">
+        Change
+        <span class="govuk-visually-hidden">England and Wales title numbers</span>
+      </a>
+    </dd>
+  </div>
+</dl>
+
+<h3 class="govuk-heading-m">UK land and property statement</h3>
+{{ govukSummaryList({
+  classes: 'govuk-!-margin-bottom-9',
+  rows: [
+  {
+    key: {
+      text: " Statement"
+    },
+    value: {
+      text: "I've added reference numbers for all UK land and property owned by the overseas entity."
+    },
+    actions: {
+      items: [
+        {
+          href: "#",
+          text: "Change",
+          visuallyHiddenText: "Has the overseas entity identified any registrable beneficial owners?"
+        }
+      ]
+    }
+  }
+  ]
+}) }} -->
+
+
+<h3 class="govuk-heading-m">
+  Title numbers for land and property in England and Wales
 </h3>
 
 <dl class="govuk-summary-list govuk-!-margin-bottom-9">
@@ -483,7 +564,28 @@
 </dl>
 
 <h3 class="govuk-heading-m">
-  Folio numbers of all UK land or property owned by the overseas entity in Northern Ireland
+  Title numbers for land and property in Scotland
+</h3>
+
+<dl class="govuk-summary-list govuk-!-margin-bottom-9">
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Title numbers
+    </dt>
+    <dd class="govuk-summary-list__value">
+      MID15313
+    </dd>
+    <dd class="govuk-summary-list__actions">
+      <a class="govuk-link" href="#">
+        Change
+        <span class="govuk-visually-hidden">Northern Ireland folio numbers</span>
+      </a>
+    </dd>
+  </div>
+</dl> 
+
+<h3 class="govuk-heading-m">
+  Folio numbers for land and property in Northern Ireland
 </h3>
 
 <dl class="govuk-summary-list govuk-!-margin-bottom-9">
@@ -501,9 +603,34 @@
       </a>
     </dd>
   </div>
-</dl>
+</dl> 
 
-<!-- ********** STATEMENTS  ********** -->
+
+<h3 class="govuk-heading-m">UK land and property statement</h3>
+{{ govukSummaryList({
+  classes: 'govuk-!-margin-bottom-9',
+  rows: [
+  {
+    key: {
+      text: " Statement"
+    },
+    value: {
+      text: "I've added reference numbers for all UK land and property owned by the overseas entity."
+    },
+    actions: {
+      items: [
+        {
+          href: "#",
+          text: "Change",
+          visuallyHiddenText: "Has the overseas entity identified any registrable beneficial owners?"
+        }
+      ]
+    }
+  }
+  ]
+}) }}
+
+<!-- ********** STATEMENTS  ********** 
 
 
 
@@ -533,7 +660,7 @@
               }
             }
             ]
-          }) }}
+          }) }} -->
 
 
 
