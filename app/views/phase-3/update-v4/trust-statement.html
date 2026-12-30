@@ -14,7 +14,8 @@
     <div class="govuk-grid-column-two-thirds">
  
             
-    <form class="form" action="/08-before-you-start" method="post">
+    <form class="form" action="/phase-3/update-v4/trust-statement" method="post">
+
         <h1 class="govuk-heading-xl">Confirm you've added all trust information</h1>
 
 
@@ -24,12 +25,13 @@
 
     <div class="govuk-checkboxes" data-module="govuk-checkboxes">
       <div class="govuk-checkboxes__item">
-        <input
-          class="govuk-checkboxes__input"
-          id="confirm-information-required"
-          name="confirmInformationRequired"
-          type="checkbox"
-          value="yes">
+   <input
+  class="govuk-checkboxes__input"
+  id="confirm-information-required"
+  name="confirmInformationRequired"
+  type="checkbox"
+  value="yes"
+  required>
 
         <label
           class="govuk-label govuk-checkboxes__label"
@@ -39,19 +41,22 @@
       </div>
 
 
-  </fieldset>
+
 </div>
 
 <br>
 <br>
 <br>
-  {{ govukButton({
-    text: "Continue"
-  }) }}
+ 
+
+{{ govukButton({
+  text: "Continue",
+  href: "/phase-3/update-v4/44-trusts-associated-with-the-overseas-entity"
+}) }}
 
 </form>
 <p class="govuk-body">
-<a href="#" class="govuk-link">Provide more information</a>.
+<a href="40-individuals-or-entities-involved-in-the-trust.html" class="govuk-link">Provide more information</a>.
 </p>
   
   </div>
