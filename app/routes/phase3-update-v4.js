@@ -866,7 +866,7 @@ router.post('/add-title-numbers-3', function (req, res) {
     res.redirect('/phase-3/update-v4/24-youre-about-to-review-beneficial-owner-and-managing-officer-information')
 
   } else {
-    res.redirect('/phase-3/update-v4/add-title-numbers-2')
+    res.redirect('/phase-3/update-v4/add-title-numbers-3')
   }
 
 })
@@ -888,7 +888,7 @@ router.post('/add-title-numbers-4', function (req, res) {
     res.redirect('/phase-3/update-v4/24-youre-about-to-review-beneficial-owner-and-managing-officer-information')
 
   } else {
-    res.redirect('/phase-3/update-v4/add-title-numbers-2')
+    res.redirect('/phase-3/update-v4/add-title-numbers-4')
   }
 
 })
@@ -898,10 +898,10 @@ router.post('/add-title-numbers-5', function (req, res) {
   const location = req.body.whereDoYouLive
 
   if (location === 'england') {
-    res.redirect('/phase-3/update-v4/england-title-numbers')
+    res.redirect('/phase-3/update-v4/england-title-numbers-2')
 
   } else if (location === 'scotland') {
-    res.redirect('/scotland-title-numbers')
+    res.redirect('/phase-3/update-v4/scotland-title-numbers')
 
   } else if (location === 'northern-ireland') {
     res.redirect('/phase-3/update-v4/ireland-folio-numbers')
@@ -910,7 +910,7 @@ router.post('/add-title-numbers-5', function (req, res) {
     res.redirect('/phase-3/update-v4/24-youre-about-to-review-beneficial-owner-and-managing-officer-information')
 
   } else {
-    res.redirect('/phase-3/update-v4/add-title-numbers-2')
+    res.redirect('/phase-3/update-v4/add-title-numbers-5')
   }
 
 })
@@ -944,6 +944,33 @@ router.post('/phase-3/update-v4/40-individuals-or-entities-involved-in-the-trust
 
 })
 
+router.post('/phase-3/update-v4/46-review-trust', function (req, res) {
 
+  const answer = req.body['entity-required-info']
+
+  if (answer === 'yes') {
+    res.redirect('/phase-3/update-v4/42-tell-us-about-the-individual')
+  } else if (answer === 'no') {
+    res.redirect('/phase-3/update-v4/partial-explanation')
+  } else {
+    res.redirect('/phase-3/update-v4/46-review-trust')
+  }
+
+})
+
+
+router.post('/phase-3/update-v4/trust-statement', function (req, res) {
+
+  const confirmed = req.session.data['confirmInformationRequired']
+
+  console.log('Checkbox value:', confirmed)
+
+  if (confirmed === 'yes') {
+    res.redirect('/phase-3/update-v4/44-trusts-associated-with-the-overseas-entity')
+  } else {
+    res.redirect('/phase-3/update-v4/trust-statement')
+  }
+
+})
 
 module.exports=router;

@@ -60,7 +60,7 @@ rows: [
       visuallyHiddenText: "Rob Wilson"
     }
   ],
-    [
+  [
     { text: "Rob Wilson" },
     { text: "Beneficiary" },
     {
@@ -73,6 +73,13 @@ rows: [
       html: '<a href="/register/trusts/trust-details-edit#involved">Change</a>',
       format: "html",
       visuallyHiddenText: "Rob Wilson"
+    }
+  ],
+  [
+    {
+      text: "Only partial information has so far been provided about this individual",
+      colspan: 4,
+      classes: "govuk-hint"
     }
   ]
 ]
@@ -137,43 +144,55 @@ rows: [
     ]
   }) }}
 
-  {{ govukRadios({
-    idPrefix: "trustTypes",
-    name: "trustTypes",
-    fieldset: {
-      legend: {
-        text: "What do you want to do next?",
-        isPageHeading: false,
-        classes: "govuk-fieldset__legend--m"
-      }
-    },
-    items: [
-      {
-        value: "former-beneficial-owner",
-        text: "Add former beneficial owner"
-      },
-      {
-        value: "individual-trusts",
-        text: "Add individual"
-      },
-      {
-        value: "ole-trusts",
-        text: "Add legal entity"
-      },
-      {
-        divider: "or"
-      },
-      {
-        value: "confirmed",
-        text: "I confirm that I have added all individuals and entities who are currently or have previously been involved in this trust."
-      }
-    ]
-  }) }}
 
+  <br>
+
+{{ govukRadios({
+  idPrefix: "trustTypes",
+  name: "trustTypes",
+  fieldset: {
+    legend: {
+      text: "What do you want to do next?",
+      isPageHeading: false,
+      classes: "govuk-fieldset__legend--m"
+    }
+  },
+  items: [
+    {
+      value: "former-beneficial-owner",
+      text: "Add former beneficial owner"
+    },
+    {
+      value: "individual-trusts",
+      text: "Add individual"
+    },
+    {
+      value: "ole-trusts",
+      text: "Add legal entity"
+    }
+  ]
+}) }}
+
+<br>
+
+ <div class="govuk-button-group">
+
+
+<div class="govuk-button-group">
 
   {{ govukButton({
     text: "Save and continue"
   }) }}
+
+  {{ govukButton({
+    text: "No more to add",
+    classes: "govuk-button--secondary",
+    href: "/phase-3/update-v4/trust-statement"
+  }) }}
+
+</div>
+
+</div>
 
 </form>
 
